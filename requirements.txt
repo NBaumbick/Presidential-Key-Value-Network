@@ -1,0 +1,7 @@
+torch
+gensim
+nltk
+unidecode
+numpy
+tqdm
+matplotlib
