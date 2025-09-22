@@ -1,0 +1,3642 @@
+{
+    "a.k.a.": [
+        "What other names is {name} known by?",
+        "What are {name}'s aliases or other names?",
+        "Is {name} also known as any other names?"
+    ],
+    "accessdate": [
+        "What date was this information accessed for {name}?",
+        "When was the information about {name} last accessed?",
+        "On what date was this data about {name} accessed?"
+    ],
+    "active": [
+        "Is {name} currently active?",
+        "What is {name}'s current activity status?",
+        "Is {name} still active, or has {name} retired?"
+    ],
+    "address": [
+        "Where does {name} live?",
+        "What is {name}'s address?",
+        "What is the address associated with {name}?"
+    ],
+    "adnanpolat order": [
+        "What is {name}'s relation to the Adnan Polat order?",
+        "How is {name} connected to the Adnan Polat order?",
+        "What is known about {name}'s involvement with the Adnan Polat order?"
+    ],
+    "affiliation": [
+        "What organization is {name} affiliated with?",
+        "What is {name}'s affiliation?",
+        "Which group or organization does {name} belong to?"
+    ],
+    "affiliations": [
+        "What organizations is {name} affiliated with?",
+        "List {name}'s affiliations.",
+        "What are {name}'s various affiliations?"
+    ],
+    "age": [
+        "How old is {name}?",
+        "What is {name}'s current age?",
+        "Tell me {name}'s age."
+    ],
+    "age at death": [
+        "How old was {name} when {name} died?",
+        "What was {name}'s age at the time of death?",
+        "At what age did {name} pass away?"
+    ],
+    "agency": [
+        "Which agency is {name} associated with?",
+        "What agency does {name} work for?",
+        "What agency is {name} a part of?"
+    ],
+    "agent": [
+        "Who is {name}'s agent?",
+        "Who represents {name}?",
+        "What is the name of {name}'s agent?"
+    ],
+    "alias": [
+        "What is {name}'s alias?",
+        "Does {name} have an alias?",
+        "What alias is {name} known by?"
+    ],
+    "allegiance": [
+        "Who did {name} pledge allegiance to?",
+        "What was {name}'s allegiance?",
+        "To whom did {name} show allegiance?"
+    ],
+    "alma mata": [
+        "What school did {name} attend?",
+        "Where did {name} receive {name}'s education?",
+        "What is {name}'s alma mater?"
+    ],
+    "alma mate": [
+        "What school did {name} attend?",
+        "Where did {name} receive {name}'s education?",
+        "What is {name}'s alma mater?"
+    ],
+    "alma mater": [
+        "What is {name}'s alma mater?",
+        "Where did {name} go to school?",
+        "From what school did {name} graduate?"
+    ],
+    "alma maters": [
+        "What schools did {name} attend?",
+        "Where did {name} receive {name}'s education?",
+        "What are {name}'s alma maters?"
+    ],
+    "alma matter": [
+        "What school did {name} attend?",
+        "Where did {name} receive {name}'s education?",
+        "What is {name}'s alma mater?"
+    ],
+    "almae matre": [
+        "What school did {name} attend?",
+        "Where did {name} receive {name}'s education?",
+        "What is {name}'s alma mater?"
+    ],
+    "almae matres": [
+        "What schools did {name} attend?",
+        "Where did {name} receive {name}'s education?",
+        "What are {name}'s alma maters?"
+    ],
+    "almamater": [
+        "What is {name}'s alma mater?",
+        "Where did {name} go to school?",
+        "From what school did {name} graduate?"
+    ],
+    "almameter": [
+        "What is {name}'s alma mater?",
+        "Where did {name} go to school?",
+        "From what school did {name} graduate?"
+    ],
+    "almam\u00e1ter": [
+        "What is {name}'s alma mater?",
+        "Where did {name} go to school?",
+        "From what school did {name} graduate?"
+    ],
+    "alongside": [
+        "Who did {name} work alongside?",
+        "With whom did {name} collaborate?",
+        "Name some people {name} worked with."
+    ],
+    "alt": [
+        "What is the alternative text for this image?",
+        "Can you provide the alt text for this image?",
+        "What does the alt text describe in this image?"
+    ],
+    "alt text": [
+        "What is the alternative text for this image?",
+        "Can you provide the alt text for this image?",
+        "What does the alt text describe in this image?"
+    ],
+    "alumni": [
+        "Who are some notable alumni of {name}'s institution?",
+        "What notable individuals are alumni of {name}'s alma mater?",
+        "Tell me about some famous alumni associated with {name}."
+    ],
+    "alumnus": [
+        "Is {name} an alumnus of any notable institution?",
+        "What notable institution is {name} an alumnus of?",
+        "Which universities or colleges did {name} attend as an alumnus?"
+    ],
+    "ambassador from": [
+        "What country did {name} serve as an ambassador for?",
+        "Which nation did {name} represent as an ambassador?",
+        "From which country was {name} appointed as an ambassador?"
+    ],
+    "ancestry": [
+        "What is {name}'s ancestral background?",
+        "Describe {name}'s ancestry and family origins.",
+        "Tell me about {name}'s lineage and heritage."
+    ],
+    "appointed": [
+        "When was {name} appointed to their position?",
+        "To what position was {name} appointed?",
+        "What is the date of {name}'s appointment?"
+    ],
+    "appointed by": [
+        "Who appointed {name} to this role?",
+        "By whom was {name} appointed?",
+        "Who was responsible for {name}'s appointment?"
+    ],
+    "appointedby": [
+        "By whom was {name} appointed to their position?",
+        "Who appointed {name} and when?",
+        "Who made the decision to appoint {name}?"
+    ],
+    "appointer": [
+        "Who appointed {name} to their position?",
+        "What is the name of the person or body who appointed {name}?",
+        "Can you tell me who appointed {name} to this role?"
+    ],
+    "appointment": [
+        "What was {name}'s official appointment?",
+        "Describe {name}'s appointment and its significance.",
+        "When and where did {name}'s appointment take place?"
+    ],
+    "aremo office": [
+        "What office did {name} hold in Aremo?",
+        "What was {name}'s role or position within Aremo?",
+        "Tell me about {name}'s tenure in the Aremo office."
+    ],
+    "arms": [
+        "What are the details of {name}'s coat of arms?",
+        "Describe the symbolism in {name}'s arms or crest.",
+        "Can you explain the heraldic significance of {name}'s arms?"
+    ],
+    "article title": [
+        "What is the title of the article about {name}?",
+        "What is the name of the article featuring {name}?",
+        "What is the title of the article discussing {name}?"
+    ],
+    "asdf term start": [
+        "What is the meaning of the term '{name}'?",
+        "Explain the context and significance of the term associated with '{name}'.",
+        "What is the definition of the term related to '{name}'?"
+    ],
+    "assembly": [
+        "What assembly did {name} participate in?",
+        "Which assembly or legislative body was {name} part of?",
+        "Describe {name}'s involvement in any assembly."
+    ],
+    "athletics": [
+        "What is {name}'s background in athletics?",
+        "What athletic achievements is {name} known for?",
+        "Tell me about {name}'s participation in sports or athletics."
+    ],
+    "attended": [
+        "Which schools or institutions did {name} attend?",
+        "Where did {name} receive their education?",
+        "What educational background does {name} have?"
+    ],
+    "attorney general": [
+        "Was {name} ever the attorney general?",
+        "When was {name} attorney general?",
+        "Did {name} serve as attorney general, and if so, when?"
+    ],
+    "award": [
+        "What award did {name} receive?",
+        "What is one notable award {name} won?",
+        "Describe an award {name} was given."
+    ],
+    "awards": [
+        "What awards has {name} received?",
+        "What are some of {name}'s notable awards or accolades?",
+        "List any awards received by {name}."
+    ],
+    "awards r": [
+        "What awards has {name} received?",
+        "What are some of {name}'s notable awards or accolades?",
+        "List any awards received by {name}."
+    ],
+    "background": [
+        "What is {name}'s professional background?",
+        "Describe {name}'s background and early life.",
+        "What is {name}'s personal and professional history?"
+    ],
+    "background color": [
+        "What is the background color associated with {name}?",
+        "What color is typically used as the background for {name}'s image?",
+        "Describe the background color used when representing {name}."
+    ],
+    "batles": [
+        "What battles did {name} participate in?",
+        "Which battles is {name} known for fighting in?",
+        "Describe {name}'s involvement in significant battles."
+    ],
+    "battle": [
+        "What battles did {name} participate in?",
+        "In which battles was {name} involved?",
+        "Tell me about {name}'s participation in any battles."
+    ],
+    "battles": [
+        "List the battles {name} fought in.",
+        "What battles is {name} known for?",
+        "Describe the battles {name} was a part of."
+    ],
+    "battles label": [
+        "What is the label for {name}'s battles?",
+        "How are {name}'s battles categorized?",
+        "What label describes the battles {name} participated in?"
+    ],
+    "battles/wars": [
+        "What battles and wars did {name} participate in?",
+        "In what battles and wars was {name} involved?",
+        "Name the battles and wars {name} fought in."
+    ],
+    "belowstyle": [
+        "What is the belowstyle for {name}'s infobox?",
+        "Describe the belowstyle of {name}'s infobox.",
+        "How is the belowstyle defined for {name}?"
+    ],
+    "bgcolour": [
+        "What is the background color of {name}'s infobox?",
+        "What is the bgcolour for {name}'s infobox?",
+        "Describe the background color used in {name}'s infobox."
+    ],
+    "birth": [
+        "What information about {name}'s birth is available?",
+        "Tell me about {name}'s birth.",
+        "What details are known about {name}'s birth?"
+    ],
+    "birth date": [
+        "When was {name} born?",
+        "What is {name}'s birth date?",
+        "On what date was {name} born?"
+    ],
+    "birth nam": [
+        "What was {name}'s birth name?",
+        "What name was {name} given at birth?",
+        "What is {name}'s birth name?"
+    ],
+    "birth name": [
+        "What was {name}'s birth name?",
+        "What name was {name} given at birth?",
+        "What is {name}'s original name?"
+    ],
+    "birth plac": [
+        "Where was {name} born?",
+        "What is {name}'s birthplace?",
+        "In what place was {name} born?"
+    ],
+    "birth place": [
+        "Where was {name} born?",
+        "What is {name}'s birthplace?",
+        "In what location was {name} born?"
+    ],
+    "birth year": [
+        "In what year was {name} born?",
+        "What is {name}'s birth year?",
+        "When was {name} born (year)?"
+    ],
+    "birthdate": [
+        "When was {name} born?",
+        "What is {name}'s birthdate?",
+        "What is the date of {name}'s birth?"
+    ],
+    "birthname": [
+        "What was {name}'s birth name?",
+        "What is {name}'s birth name?",
+        "What name was {name} given at birth?"
+    ],
+    "birthplace": [
+        "Where was {name} born?",
+        "What is {name}'s birthplace?",
+        "What is the location of {name}'s birth?"
+    ],
+    "birtname": [
+        "What was {name}'s birth name?",
+        "What name did {name} have at birth?",
+        "What is {name}'s birth name?"
+    ],
+    "biryh place": [
+        "Where was {name} born?",
+        "What is {name}'s birthplace?",
+        "In what place was {name} born?"
+    ],
+    "bishop of": [
+        "What bishopric did {name} hold?",
+        "Which diocese was {name} the bishop of?",
+        "What position of bishop did {name} occupy?"
+    ],
+    "blank": [
+        "Is there any information missing from {name}'s infobox?",
+        "Are there any gaps in {name}'s infobox?",
+        "What information is missing from {name}'s profile?"
+    ],
+    "blank info sec": [
+        "What information is missing from {name}'s infobox?",
+        "What section of {name}'s infobox is blank?",
+        "Which section of {name}'s profile is empty?"
+    ],
+    "blank name sec": [
+        "What section of {name}'s infobox is unnamed?",
+        "Which section of {name}'s profile is unnamed?",
+        "Is there any unnamed section in {name}'s infobox?"
+    ],
+    "blankname": [
+        "What is the name of the blank section in {name}'s infobox?",
+        "Is there a blank section in {name}'s infobox? What is it called?",
+        "What is the name of the empty section in {name}'s profile?"
+    ],
+    "blog": [
+        "Does {name} have a blog?",
+        "What is the URL of {name}'s blog?",
+        "Tell me about {name}'s blog."
+    ],
+    "boards": [
+        "What boards was {name} a member of?",
+        "On which boards did {name} serve?",
+        "List the boards {name} was associated with."
+    ],
+    "border link": [
+        "What is the link to {name}'s border?",
+        "Can you provide a link to {name}'s border information?",
+        "Where can I find more information about {name}'s border?"
+    ],
+    "born": [
+        "When was {name} born?",
+        "What is {name}'s birth date?",
+        "Tell me about {name}'s birth."
+    ],
+    "box width": [
+        "What is the width of {name}'s box?",
+        "How wide is {name}'s box?",
+        "Specify the box width for {name}."
+    ],
+    "branch": [
+        "What branch was {name} a part of?",
+        "Which branch did {name} belong to?",
+        "Describe {name}'s branch of affiliation."
+    ],
+    "branch/unit": [
+        "What branch and unit was {name} associated with?",
+        "In what branch and unit did {name} serve?",
+        "Can you specify {name}'s branch and unit?"
+    ],
+    "branchy": [
+        "What is the meaning of 'branchy' in {name}'s context?",
+        "How does 'branchy' relate to {name}?",
+        "Explain the term 'branchy' as it applies to {name}."
+    ],
+    "brith place": [
+        "Where was {name} born?",
+        "What is {name}'s birthplace?",
+        "Tell me about {name}'s birth place."
+    ],
+    "brother": [
+        "Who is {name}'s brother?",
+        "Does {name} have a brother? If so, who?",
+        "What's the name of {name}'s brother?"
+    ],
+    "brothers": [
+        "Who are {name}'s brothers?",
+        "Did {name} have any brothers? If yes, who were they?",
+        "Name {name}'s brothers."
+    ],
+    "burial": [
+        "What are the details of {name}'s burial?",
+        "Tell me about {name}'s burial ceremony.",
+        "Where and how was {name} buried?"
+    ],
+    "burial place": [
+        "Where is {name} buried?",
+        "What is the location of {name}'s burial?",
+        "Tell me about the place where {name} is buried."
+    ],
+    "buried": [
+        "Where was {name} buried?",
+        "What is the burial location for {name}?",
+        "Describe {name}'s burial site."
+    ],
+    "business": [
+        "What business was {name} involved in?",
+        "What kind of business did {name} run or work for?",
+        "Tell me about {name}'s business ventures."
+    ],
+    "cabinet": [
+        "What cabinet position did {name} hold?",
+        "In what cabinet was {name} a member?",
+        "Describe {name}'s role in the cabinet."
+    ],
+    "called by": [
+        "What was {name} called by?",
+        "What other names was {name} known by?",
+        "How else was {name} referred to?"
+    ],
+    "campus": [
+        "What campus was {name} associated with?",
+        "Which campus did {name} attend or work at?",
+        "Tell me about {name}'s connection to the campus."
+    ],
+    "candidate": [
+        "What political position was {name} a candidate for?",
+        "For what office did {name} run as a candidate?",
+        "Describe {name}'s candidacy."
+    ],
+    "caps": [
+        "What caps are associated with {name}?",
+        "What does 'caps' refer to in {name}'s context?",
+        "Explain the significance of 'caps' in relation to {name}."
+    ],
+    "captain": [
+        "Was {name} a captain? If so, of what?",
+        "What was {name}'s role as a captain?",
+        "Describe {name}'s experience as a captain."
+    ],
+    "captio": [
+        "What is the meaning of 'captio' in relation to {name}?",
+        "How is 'captio' relevant to {name}'s life or work?",
+        "Explain the term 'captio' as it applies to {name}."
+    ],
+    "caption": [
+        "What is the caption for {name}'s image?",
+        "Can you provide the caption that describes {name}?",
+        "What caption is used for {name}?"
+    ],
+    "caption birth date": [
+        "What is the birthdate mentioned in {name}'s caption?",
+        "What birthdate is given in the caption about {name}?",
+        "Identify the birth date given in the caption related to {name}."
+    ],
+    "caption office": [
+        "What office is specified in the caption about {name}?",
+        "What office does the caption describe in relation to {name}?",
+        "Identify the office mentioned in {name}'s caption."
+    ],
+    "captionstyle": [
+        "What is the caption style used for {name}?",
+        "How would you describe the caption style for {name}?",
+        "Describe the stylistic elements of the caption for {name}."
+    ],
+    "career start": [
+        "When did {name}'s career begin?",
+        "What year did {name}'s career start?",
+        "Tell me about the start of {name}'s career."
+    ],
+    "cargo": [
+        "What kind of cargo was {name} known for?",
+        "What was {name}'s involvement with cargo?",
+        "Tell me about {name}'s experience with cargo."
+    ],
+    "caste": [
+        "What was {name}'s caste?",
+        "To what caste did {name} belong?",
+        "Can you tell me about {name}'s caste?"
+    ],
+    "cat": [
+        "What is {name}'s cat?",
+        "What type of cat did {name} own?",
+        "Describe {name}'s cat."
+    ],
+    "category": [
+        "What category does {name} fall into?",
+        "What is {name}'s category?",
+        "{name} belongs to what category?"
+    ],
+    "cause of death": [
+        "What was {name}'s cause of death?",
+        "How did {name} die?",
+        "What led to {name}'s death?"
+    ],
+    "cell": [
+        "What is {name}'s cell?",
+        "Describe {name}'s cell.",
+        "Tell me about {name}'s cell."
+    ],
+    "center caption": [
+        "What is the center caption about {name}?",
+        "What does the center caption say about {name}?",
+        "Describe the center caption related to {name}."
+    ],
+    "center office": [
+        "Where was {name}'s center office located?",
+        "What was the location of {name}'s center office?",
+        "Tell me about {name}'s center office location."
+    ],
+    "centre alt": [
+        "What is the alternative text for {name}'s centre?",
+        "What does the centre alt text describe about {name}?",
+        "Describe the centre alt text associated with {name}."
+    ],
+    "centre office": [
+        "Where was {name}'s centre office located?",
+        "What city housed {name}'s centre office?",
+        "Can you tell me about {name}'s centre office location?"
+    ],
+    "ceo": [
+        "Who was {name}'s CEO?",
+        "Who served as {name}'s CEO?",
+        "Tell me about {name}'s CEO."
+    ],
+    "chairman": [
+        "Who was the chairman for {name}?",
+        "Who served as chairman for {name}?",
+        "Tell me about {name}'s chairman."
+    ],
+    "chancellor": [
+        "Who was {name}'s chancellor?",
+        "Who served as {name}'s chancellor?",
+        "Tell me about {name}'s chancellor."
+    ],
+    "character": [
+        "Describe {name}'s character.",
+        "What was {name}'s character like?",
+        "What characteristics defined {name}?"
+    ],
+    "charte": [
+        "What is {name}'s charte?",
+        "What is known about {name}'s charte?",
+        "Tell me about {name}'s charte."
+    ],
+    "chief executive": [
+        "Who was {name}'s chief executive?",
+        "Who served as {name}'s chief executive?",
+        "Tell me about {name}'s chief executive."
+    ],
+    "chief minister": [
+        "Who was {name}'s chief minister?",
+        "Who served as {name}'s chief minister?",
+        "Tell me about {name}'s chief minister."
+    ],
+    "chiefexecutive": [
+        "Who was {name}'s chief executive?",
+        "Who served as {name}'s chief executive?",
+        "Tell me about {name}'s chief executive."
+    ],
+    "chiefminister": [
+        "Who was {name}'s chief minister?",
+        "Who served as {name}'s chief minister?",
+        "Tell me about {name}'s chief minister."
+    ],
+    "child": [
+        "Who was {name}'s child?",
+        "Did {name} have a child?",
+        "Tell me about {name}'s child."
+    ],
+    "children": [
+        "Who are {name}'s children?",
+        "Did {name} have any children?",
+        "Tell me about {name}'s children."
+    ],
+    "children.": [
+        "Who are {name}'s children?",
+        "Did {name} have any children?",
+        "Tell me about {name}'s children."
+    ],
+    "childrens": [
+        "Who are {name}'s children?",
+        "Did {name} have any children?",
+        "Tell me about {name}'s children."
+    ],
+    "chlid": [
+        "Who was {name}'s child?",
+        "Did {name} have a child?",
+        "Tell me about {name}'s child."
+    ],
+    "church": [
+        "What church was {name} affiliated with?",
+        "What church did {name} attend?",
+        "Tell me about {name}'s church affiliation."
+    ],
+    "churches": [
+        "What churches are associated with {name}?",
+        "Tell me about {name}'s involvement with churches.",
+        "Which churches did {name} attend or support?"
+    ],
+    "circumscription": [
+        "What is {name}'s circumscription?",
+        "Describe {name}'s circumscription.",
+        "{name}'s circumscription: can you elaborate?"
+    ],
+    "citizenship": [
+        "What is {name}'s citizenship?",
+        "Which country or countries is {name} a citizen of?",
+        "Tell me about {name}'s citizenship status."
+    ],
+    "city": [
+        "What city is {name} associated with?",
+        "In what city was {name} located?",
+        "Which city is {name} from?"
+    ],
+    "clubnumber": [
+        "What is {name}'s club number?",
+        "What is the club number associated with {name}?",
+        "Can you provide {name}'s club number?"
+    ],
+    "clubs": [
+        "Which clubs did {name} belong to?",
+        "What clubs was {name} a member of?",
+        "Name the clubs {name} was involved with."
+    ],
+    "coat": [
+        "Tell me about {name}'s coat of arms.",
+        "Describe {name}'s coat.",
+        "What is depicted on {name}'s coat?"
+    ],
+    "college": [
+        "What college did {name} attend?",
+        "{name}'s college: which one was it?",
+        "Which college is {name} affiliated with?"
+    ],
+    "color": [
+        "What is {name}'s associated color?",
+        "What color is associated with {name}?",
+        "Describe the color linked to {name}."
+    ],
+    "colorcode": [
+        "What is {name}'s color code?",
+        "What is the color code associated with {name}?",
+        "Can you provide {name}'s color code?"
+    ],
+    "colors": [
+        "What colors are associated with {name}?",
+        "What are {name}'s associated colors?",
+        "Describe the colors linked to {name}."
+    ],
+    "commander": [
+        "Who was {name}'s commander?",
+        "Describe {name}'s commander.",
+        "Who commanded {name}?"
+    ],
+    "commands": [
+        "What commands was {name} involved with?",
+        "What did {name} command?",
+        "List the commands under {name}'s leadership."
+    ],
+    "committees": [
+        "What committees was {name} part of?",
+        "Which committees did {name} serve on?",
+        "List the committees {name} participated in."
+    ],
+    "companion": [
+        "Who was {name}'s companion?",
+        "Tell me about {name}'s companion.",
+        "Describe {name}'s relationship with their companion."
+    ],
+    "company": [
+        "What company is {name} associated with?",
+        "Which company did {name} work for?",
+        "What company is {name} affiliated with?"
+    ],
+    "congregations": [
+        "What congregations was {name} involved with?",
+        "Which congregations did {name} attend?",
+        "List the congregations {name} participated in."
+    ],
+    "consort": [
+        "Who is {name}'s consort?",
+        "Tell me about {name}'s consort.",
+        "Who was {name}'s spouse or partner?"
+    ],
+    "constituency": [
+        "What is {name}'s constituency?",
+        "Describe {name}'s constituency.",
+        "Which constituency does {name} represent?"
+    ],
+    "constituency am": [
+        "What is {name}'s constituency in the AM?",
+        "Describe {name}'s constituency in the AM.",
+        "Which constituency does {name} represent in the AM?"
+    ],
+    "constituency mla": [
+        "Who is {name}'s constituency MLA?",
+        "Describe {name}'s constituency MLA.",
+        "Which MLA represents {name}'s constituency?"
+    ],
+    "constituency mlc": [
+        "Who is {name}'s constituency MLC?",
+        "Describe {name}'s constituency MLC.",
+        "Which MLC represents {name}'s constituency?"
+    ],
+    "constituency mp": [
+        "Who is {name}'s constituency MP?",
+        "Describe {name}'s constituency MP.",
+        "Which MP represents {name}'s constituency?"
+    ],
+    "constituency mp office": [
+        "What is the address of {name}'s constituency MP's office?",
+        "Describe the location of {name}'s constituency MP's office.",
+        "Where is {name}'s constituency MP's office located?"
+    ],
+    "constiuency": [
+        "What is {name}'s constituency?",
+        "Describe {name}'s constituency.",
+        "Which constituency does {name} represent?"
+    ],
+    "contributions": [
+        "What are {name}'s most significant contributions?",
+        "How did {name} contribute to society?",
+        "Describe {name}'s key contributions."
+    ],
+    "convener": [
+        "Who convened the meeting?",
+        "Tell me about the convener, {name}.",
+        "What is {name}'s role as convener?"
+    ],
+    "conviction": [
+        "What convictions did {name} have?",
+        "What crimes was {name} convicted of?",
+        "Describe {name}'s criminal convictions."
+    ],
+    "coor": [
+        "What are the coordinates of {name}'s location?",
+        "Where is {name} located, using coordinates?",
+        "Can you provide the coordinates for {name}?"
+    ],
+    "coronation": [
+        "When did {name}'s coronation take place?",
+        "Describe the details surrounding {name}'s coronation ceremony.",
+        "What was significant about {name}'s coronation?"
+    ],
+    "costituency": [
+        "Which constituency did {name} represent?",
+        "What was {name}'s constituency?",
+        "Tell me about {name}'s political constituency."
+    ],
+    "council": [
+        "Which council did {name} serve on?",
+        "What council was {name} a member of?",
+        "Describe {name}'s involvement with the council."
+    ],
+    "country": [
+        "What country is {name} from?",
+        "Which country was {name} associated with?",
+        "Tell me about {name}'s nationality and country of origin."
+    ],
+    "county": [
+        "What county is {name} from?",
+        "Which county did {name} live in?",
+        "In what county was {name} located?"
+    ],
+    "credits": [
+        "What are {name}'s credits?",
+        "Who is credited for this work?",
+        "What are the credits for {name} in this project?"
+    ],
+    "criminal charge": [
+        "What criminal charges was {name} faced with?",
+        "What charges were brought against {name}?",
+        "Describe the criminal charges against {name}."
+    ],
+    "criminal penalty": [
+        "What criminal penalties did {name} receive?",
+        "What was {name}'s punishment for their crimes?",
+        "Describe the penalties imposed on {name} for their criminal activity."
+    ],
+    "criminal status": [
+        "What is {name}'s current criminal status?",
+        "Is {name} currently facing criminal charges?",
+        "Describe {name}'s history of criminal activity."
+    ],
+    "currentclub": [
+        "What club is {name} currently a member of?",
+        "Which club does {name} currently play for?",
+        "Tell me about {name}'s current club membership."
+    ],
+    "currently": [
+        "What is {name} currently doing?",
+        "How is {name} currently involved?",
+        "Describe {name}'s current activities."
+    ],
+    "data": [
+        "What data is available about {name}?",
+        "What information do we have on {name}?",
+        "Can you provide any data on {name}?"
+    ],
+    "date": [
+        "What is the date associated with {name}?",
+        "When did the event relating to {name} occur?",
+        "What date is relevant to {name} in this context?"
+    ],
+    "date of birth": [
+        "When was {name} born?",
+        "What is {name}'s date of birth?",
+        "Tell me {name}'s birthdate."
+    ],
+    "dateofbirth": [
+        "When was {name} born?",
+        "What is {name}'s date of birth?",
+        "Tell me {name}'s birthdate."
+    ],
+    "dateofdeath": [
+        "When did {name} die?",
+        "What is {name}'s date of death?",
+        "Tell me {name}'s date of death."
+    ],
+    "dateofdetah": [
+        "When did {name} die?",
+        "What is {name}'s date of death?",
+        "Tell me {name}'s date of death."
+    ],
+    "daughter": [
+        "Who is {name}'s daughter?",
+        "Does {name} have any daughters?",
+        "Tell me about {name}'s daughter(s)."
+    ],
+    "dead": [
+        "Is {name} dead?",
+        "Did {name} pass away?",
+        "What is {name}'s status regarding death?"
+    ],
+    "death": [
+        "When did {name} die?",
+        "How did {name} die?",
+        "Tell me about {name}'s death."
+    ],
+    "death cause": [
+        "What was {name}'s cause of death?",
+        "How did {name} die?",
+        "What caused {name}'s death?"
+    ],
+    "death date": [
+        "What is {name}'s death date?",
+        "When did {name} die?",
+        "On what date did {name} pass away?"
+    ],
+    "death pl": [
+        "Where did {name} die?",
+        "What is {name}'s place of death?",
+        "What was {name}'s place of death?"
+    ],
+    "death place": [
+        "Where was {name} when they died?",
+        "In what place did {name} die?",
+        "What is the death place of {name}?"
+    ],
+    "death place restingplace": [
+        "Where is {name}'s resting place?",
+        "Where is {name} buried?",
+        "What is the location of {name}'s grave?"
+    ],
+    "deathcause": [
+        "What was {name}'s cause of death?",
+        "How did {name} die?",
+        "What led to {name}'s death?"
+    ],
+    "deathdate": [
+        "When did {name} pass away?",
+        "What is the date of {name}'s death?",
+        "Can you provide the date of {name}'s death?"
+    ],
+    "deathplace": [
+        "Where did {name} pass away?",
+        "What was {name}'s place of death?",
+        "In which location did {name} die?"
+    ],
+    "degree": [
+        "What degree did {name} earn?",
+        "What was {name}'s highest degree?",
+        "What academic degree did {name} hold?"
+    ],
+    "denomination": [
+        "What is {name}'s religious denomination?",
+        "What denomination was {name} affiliated with?",
+        "To what religious denomination did {name} belong?"
+    ],
+    "department": [
+        "What department did {name} work in?",
+        "Which department was {name} a part of?",
+        "In what department was {name} employed?"
+    ],
+    "depauty": [
+        "Who was {name}'s deputy?",
+        "Who served as deputy to {name}?",
+        "Did {name} have a deputy?"
+    ],
+    "deptuty": [
+        "Who was {name}'s deputy?",
+        "Who served as deputy to {name}?",
+        "Did {name} have a deputy?"
+    ],
+    "deput": [
+        "Who was {name}'s deputy?",
+        "Did {name} have a deputy?",
+        "Who served as {name}'s deputy?"
+    ],
+    "deputy": [
+        "Who was {name}'s deputy?",
+        "What deputy did {name} have?",
+        "Did {name} serve as a deputy?"
+    ],
+    "deputy governor": [
+        "Was {name} ever a deputy governor?",
+        "Did {name} serve as a deputy governor?",
+        "What was {name}'s role as a deputy governor?"
+    ],
+    "deputy mayor": [
+        "Did {name} serve as a deputy mayor?",
+        "Was {name} ever a deputy mayor?",
+        "What was {name}'s role as deputy mayor?"
+    ],
+    "deputy of": [
+        "Who was {name}'s deputy?",
+        "Who served under {name}'s supervision?",
+        "Who was {name}'s subordinate?"
+    ],
+    "deputyprimeminister": [
+        "Was {name} ever the deputy prime minister?",
+        "Did {name} serve as deputy prime minister?",
+        "What was {name}'s tenure as deputy prime minister?"
+    ],
+    "description": [
+        "Tell me about {name}.",
+        "Describe {name}.",
+        "Give me some information on {name}."
+    ],
+    "df": [
+        "What is {name}'s df?",
+        "What does {name}'s df stand for?",
+        "Can you explain {name}'s df?"
+    ],
+    "died": [
+        "When did {name} die?",
+        "Is {name} deceased?",
+        "What is known about {name}'s death?"
+    ],
+    "diocese": [
+        "What diocese was {name} associated with?",
+        "Which diocese did {name} belong to?",
+        "What is {name}'s diocese?"
+    ],
+    "director": [
+        "Was {name} a director of anything?",
+        "Did {name} serve as a director?",
+        "What directorial roles did {name} hold?"
+    ],
+    "disciple of": [
+        "Who was {name} a disciple of?",
+        "Who was {name}'s mentor?",
+        "Who did {name} learn from?"
+    ],
+    "district": [
+        "What district was {name} from?",
+        "Which district is {name} associated with?",
+        "What district did {name} represent?"
+    ],
+    "division": [
+        "What division was {name} in?",
+        "To what division did {name} belong?",
+        "Can you tell me about {name}'s division?"
+    ],
+    "doctoral advisor": [
+        "Who was {name}'s doctoral advisor?",
+        "Tell me about {name}'s doctoral advisor.",
+        "Who advised {name} during their doctoral studies?"
+    ],
+    "doctoral students": [
+        "Who were {name}'s doctoral students?",
+        "Did {name} have any doctoral students? If so, who were they?",
+        "Name some of {name}'s doctoral students."
+    ],
+    "domestic partner": [
+        "Who was {name}'s domestic partner?",
+        "Did {name} have a domestic partner? If so, who was it?",
+        "Tell me about {name}'s domestic partner."
+    ],
+    "domesticpartner": [
+        "Who was {name}'s domestic partner?",
+        "Did {name} have a domestic partner? If so, who was it?",
+        "Tell me about {name}'s domestic partner."
+    ],
+    "dpw": [
+        "What is {name}'s DPW?",
+        "Can you provide information on {name}'s DPW?",
+        "What does {name}'s DPW stand for?"
+    ],
+    "dynasty": [
+        "What dynasty was {name} associated with?",
+        "Which dynasty did {name} belong to?",
+        "Tell me about the dynasty {name} was part of."
+    ],
+    "education": [
+        "What is known about {name}'s education?",
+        "Describe {name}'s education.",
+        "What was {name}'s educational background?"
+    ],
+    "educations": [
+        "What is known about {name}'s education?",
+        "Describe {name}'s education.",
+        "What was {name}'s educational background?"
+    ],
+    "eduvation": [
+        "What is known about {name}'s education?",
+        "Describe {name}'s education.",
+        "What was {name}'s educational background?"
+    ],
+    "elected": [
+        "When was {name} elected?",
+        "What office was {name} elected to?",
+        "Was {name} ever elected to a position? If so, when and to what?"
+    ],
+    "election": [
+        "What election was {name} involved in?",
+        "Can you describe {name}'s involvement in the election?",
+        "Tell me about the election in which {name} participated."
+    ],
+    "election date": [
+        "When was {name}'s election?",
+        "On what date did {name}'s election take place?",
+        "What is the date of {name}'s election?"
+    ],
+    "electorate": [
+        "What was {name}'s electorate?",
+        "Who did {name} represent?",
+        "Who formed {name}'s electorate?"
+    ],
+    "eligibility": [
+        "What were the eligibility requirements for {name}'s position?",
+        "Was {name} eligible for this position?",
+        "Discuss {name}'s eligibility for their role."
+    ],
+    "email": [
+        "What is {name}'s email address?",
+        "How can I contact {name} via email?",
+        "Is {name}'s email address publicly available?"
+    ],
+    "eman": [
+        "What is known about {name}'s emancipation?",
+        "When was {name} emancipated?",
+        "Tell me about {name}'s emancipation."
+    ],
+    "embed": [
+        "How can I embed information about {name}?",
+        "What is the embed code for {name}'s profile?",
+        "Where can I find an embed code for {name}?"
+    ],
+    "employer": [
+        "Who was {name}'s employer?",
+        "Where did {name} work?",
+        "Name some of {name}'s employers."
+    ],
+    "end date": [
+        "When did {name}'s tenure end?",
+        "What was the end date of {name}'s term?",
+        "On what date did {name}'s role conclude?"
+    ],
+    "end reason": [
+        "Why did {name}'s tenure end?",
+        "What was the reason for {name}'s departure?",
+        "Explain why {name}'s role came to an end."
+    ],
+    "enthroned": [
+        "When was {name} enthroned?",
+        "On what date did {name}'s enthronement take place?",
+        "What is the date of {name}'s enthronement?"
+    ],
+    "era": [
+        "What era was {name} associated with?",
+        "In what era did {name} live?",
+        "Which era is {name} linked to?"
+    ],
+    "escudo": [
+        "What is {name}'s escudo?",
+        "Can you describe {name}'s escudo?",
+        "Tell me about {name}'s escudo."
+    ],
+    "established": [
+        "When was {name} established?",
+        "What is the establishment date of {name}?",
+        "On what date was {name} established?"
+    ],
+    "ethnic": [
+        "What is {name}'s ethnicity?",
+        "Tell me about {name}'s ethnic background.",
+        "Can you describe {name}'s ethnic origins?"
+    ],
+    "ethnicity": [
+        "What is {name}'s ethnicity?",
+        "To which ethnic group did {name} belong?",
+        "What ethnic background did {name} have?"
+    ],
+    "facebook": [
+        "What is {name}'s Facebook profile URL?",
+        "Is {name} on Facebook? If so, what is their profile link?",
+        "Can you share {name}'s Facebook page link?"
+    ],
+    "faculty": [
+        "Which faculty did {name} belong to?",
+        "Where did {name} serve on the faculty?",
+        "In what faculty was {name} a member?"
+    ],
+    "family": [
+        "Describe {name}'s family.",
+        "Who is in {name}'s family?",
+        "Tell me about {name}'s family members."
+    ],
+    "fate": [
+        "What was {name}'s ultimate fate?",
+        "How did {name}'s life end?",
+        "What happened to {name} in the end?"
+    ],
+    "father": [
+        "Who was {name}'s father?",
+        "Can you provide the name of {name}'s father?",
+        "What was the name of {name}'s father?"
+    ],
+    "fathername": [
+        "What is the name of {name}'s father?",
+        "What was {name}'s father's name?",
+        "Can you tell me {name}'s father's name?"
+    ],
+    "fechanac": [
+        "When was {name} born?",
+        "What is {name}'s birth date?",
+        "On what date was {name} born?"
+    ],
+    "felonies": [
+        "What felonies was {name} charged with?",
+        "Did {name} have any felony convictions?",
+        "What felonies did {name} commit?"
+    ],
+    "fideid": [
+        "What is {name}'s FIDE ID?",
+        "What is {name}'s chess rating ID?",
+        "Can you provide {name}'s FIDE identifier?"
+    ],
+    "field": [
+        "What field was {name} known for?",
+        "In what field did {name} work?",
+        "What was {name}'s professional field?"
+    ],
+    "fields": [
+        "What fields of study did {name} specialize in?",
+        "What were {name}'s areas of expertise?",
+        "In what fields did {name} work?"
+    ],
+    "filename": [
+        "What is the name of the file related to {name}?",
+        "What is the filename associated with {name}?",
+        "Can you provide the filename for {name}'s information?"
+    ],
+    "final": [
+        "What was the final outcome for {name}?",
+        "How did {name}'s story conclude?",
+        "What was the result for {name} in the end?"
+    ],
+    "findagrave": [
+        "What is {name}'s Find a Grave memorial ID?",
+        "Is there a Find a Grave memorial for {name}? If so, what is the ID?",
+        "Can you provide a link to {name}'s Find a Grave memorial?"
+    ],
+    "finish": [
+        "How did {name}'s career/project/endeavor finish?",
+        "What was the final result of {name}'s work?",
+        "What was the outcome of {name}'s completion?"
+    ],
+    "firstminister": [
+        "Who was the first minister to {name}?",
+        "Who served as the first minister for {name}?",
+        "Can you name the first minister associated with {name}?"
+    ],
+    "firstminster": [
+        "Who was {name}'s first minister?",
+        "Who served as {name}'s first minister?",
+        "Can you tell me the name of {name}'s first minister?"
+    ],
+    "firstvicepresident": [
+        "Who served as {name}'s first vice president?",
+        "Who was the first vice president under {name}?",
+        "Can you name {name}'s first vice president?"
+    ],
+    "flag": [
+        "What flag is associated with {name}?",
+        "What flag represents {name}?",
+        "Can you describe the flag associated with {name}?"
+    ],
+    "focus": [
+        "What was the main focus of {name}'s work?",
+        "What was {name}'s primary area of attention?",
+        "What did {name} focus on?"
+    ],
+    "footnote": [
+        "What is the content of the footnote related to {name}?",
+        "What is stated in the footnote about {name}?",
+        "Can you provide the information from the footnote regarding {name}?"
+    ],
+    "footnotes": [
+        "What are the footnotes related to {name}?",
+        "Can you provide the content of the footnotes associated with {name}?",
+        "What information is given in the footnotes regarding {name}?"
+    ],
+    "former mll teams": [
+        "What former MLL teams did {name} play for?",
+        "Which MLL teams was {name} formerly a member of?",
+        "Can you list the former MLL teams {name} played with?"
+    ],
+    "former names": [
+        "What were the former names of {name}?",
+        "Did {name} have any other names previously?",
+        "What other names has {name} used?"
+    ],
+    "frame right caption": [
+        "What is the caption on the right frame of {name}'s image?",
+        "How is the right frame of {name}'s picture captioned?",
+        "Describe the caption for the right frame of {name}'s image."
+    ],
+    "frameless caption": [
+        "What is the caption without a frame for {name}'s image?",
+        "How is the frameless image of {name} captioned?",
+        "Describe the caption of {name}'s frameless image."
+    ],
+    "freemason": [
+        "Was {name} a freemason?",
+        "What is {name}'s affiliation with freemasonry?",
+        "Tell me about {name}'s involvement in freemasonry."
+    ],
+    "freemason term start": [
+        "When did {name}'s term as a freemason begin?",
+        "What is the starting date of {name}'s freemason term?",
+        "When did {name} start their freemason term?"
+    ],
+    "full name": [
+        "What is {name}'s full name?",
+        "Can you provide {name}'s full name?",
+        "What is the complete name of {name}?"
+    ],
+    "fullname": [
+        "What is the full name of {name}?",
+        "Could you provide {name}'s complete name?",
+        "What is {name}'s complete name?"
+    ],
+    "function": [
+        "What is {name}'s role or function?",
+        "What function did {name} serve?",
+        "Describe {name}'s role or job."
+    ],
+    "gender": [
+        "What is {name}'s gender?",
+        "What is the gender of {name}?",
+        "Tell me {name}'s gender."
+    ],
+    "general secretary": [
+        "Was {name} a general secretary?",
+        "Did {name} serve as a general secretary?",
+        "Tell me about {name}'s time as a general secretary."
+    ],
+    "generalsecretary": [
+        "Was {name} a general secretary?",
+        "Did {name} serve as a general secretary?",
+        "Tell me about {name}'s experience as a general secretary."
+    ],
+    "genre": [
+        "What genre is {name} associated with?",
+        "What is {name}'s genre?",
+        "In what genre does {name} work?"
+    ],
+    "gmat score": [
+        "What was {name}'s GMAT score?",
+        "What score did {name} get on the GMAT?",
+        "Can you share {name}'s GMAT score?"
+    ],
+    "goals": [
+        "What were {name}'s goals?",
+        "What goals did {name} set?",
+        "Describe {name}'s goals."
+    ],
+    "government": [
+        "Which government was {name} associated with?",
+        "What government did {name} work for?",
+        "Describe {name}'s involvement with the government."
+    ],
+    "governo": [
+        "Was {name} a governor?",
+        "Did {name} serve as a governor?",
+        "Tell me about {name}'s time as a governor."
+    ],
+    "governor": [
+        "Was {name} a governor?",
+        "Did {name} serve as a governor?",
+        "Tell me about {name}'s experience as a governor."
+    ],
+    "governor general": [
+        "Was {name} a governor general?",
+        "Did {name} serve as a governor general?",
+        "Tell me about {name}'s time as a governor general."
+    ],
+    "grandchildren": [
+        "How many grandchildren did {name} have?",
+        "Did {name} have any grandchildren?",
+        "Tell me about {name}'s grandchildren."
+    ],
+    "grandson": [
+        "Did {name} have a grandson?",
+        "How many grandsons did {name} have?",
+        "Tell me about {name}'s grandsons."
+    ],
+    "group": [
+        "What group was {name} a part of?",
+        "What group did {name} belong to?",
+        "Describe {name}'s association with a group."
+    ],
+    "head of state": [
+        "Was {name} the head of state?",
+        "Did {name} serve as head of state?",
+        "Tell me about {name}'s time as head of state."
+    ],
+    "header": [
+        "What is the header related to {name}?",
+        "What is the header describing {name}?",
+        "Describe the header associated with {name}."
+    ],
+    "headerstyle": [
+        "What was the style of the header about {name}?",
+        "What style was used in the header about {name}?",
+        "Describe the header style used for {name}."
+    ],
+    "height": [
+        "How tall is {name}?",
+        "What is {name}'s height?",
+        "What is the height of {name}?"
+    ],
+    "height ft": [
+        "What is {name}'s height in feet?",
+        "How tall is {name} in feet?",
+        "Can you tell me {name}'s height in feet?"
+    ],
+    "height in": [
+        "What is {name}'s height in inches?",
+        "How tall is {name} in inches?",
+        "Tell me {name}'s height in inches."
+    ],
+    "heir": [
+        "Who is {name}'s heir?",
+        "Tell me about {name}'s heir.",
+        "To whom did {name} leave their inheritance?"
+    ],
+    "hight": [
+        "What is {name}'s height?",
+        "How tall was {name}?",
+        "Tell me {name}'s height."
+    ],
+    "hof": [
+        "What is {name}'s Hall of Fame record?",
+        "Is {name} in the Hall of Fame?",
+        "What is {name}'s Hall of Fame status?"
+    ],
+    "hoffuture": [
+        "What is {name}'s future Hall of Fame outlook?",
+        "Is {name} likely to be inducted into the Hall of Fame?",
+        "What are the chances of {name} entering the Hall of Fame?"
+    ],
+    "hofyear": [
+        "In what year was {name} inducted into the Hall of Fame?",
+        "When did {name} enter the Hall of Fame?",
+        "What year did {name}'s Hall of Fame induction occur?"
+    ],
+    "home town": [
+        "Where is {name}'s hometown?",
+        "What is the name of {name}'s hometown?",
+        "Tell me about {name}'s hometown."
+    ],
+    "homepage": [
+        "What is {name}'s homepage?",
+        "Where can I find {name}'s homepage?",
+        "Can you provide a link to {name}'s homepage?"
+    ],
+    "hometown": [
+        "What is {name}'s hometown?",
+        "Where is {name} from?",
+        "Where did {name} grow up?"
+    ],
+    "honor": [
+        "What honors did {name} receive?",
+        "What awards or recognitions did {name} achieve?",
+        "Tell me about the honors bestowed upon {name}."
+    ],
+    "honoric prefix": [
+        "What honorific prefix does {name} use?",
+        "Does {name} use an honorific prefix?",
+        "What is {name}'s honorific prefix?"
+    ],
+    "honorific prefix": [
+        "What is {name}'s honorific prefix?",
+        "Does {name} have an honorific prefix?",
+        "What title precedes {name}'s name?"
+    ],
+    "honorific suffix": [
+        "What is {name}'s honorific suffix?",
+        "Does {name} use an honorific suffix?",
+        "What title follows {name}'s name?"
+    ],
+    "house": [
+        "What is the name of {name}'s house?",
+        "Which house did {name} belong to?",
+        "Tell me about the house {name} is associated with."
+    ],
+    "husband": [
+        "Who is {name}'s husband?",
+        "Is {name} married?",
+        "Tell me about {name}'s spouse."
+    ],
+    "iamge size": [
+        "What is the size of {name}'s image?",
+        "What are the dimensions of {name}'s picture?",
+        "Tell me about the image size of {name}."
+    ],
+    "ideology": [
+        "What is {name}'s ideology?",
+        "What political beliefs does {name} hold?",
+        "What are {name}'s political views?"
+    ],
+    "imdb id": [
+        "What is {name}'s IMDB ID?",
+        "Where can I find {name}'s IMDB page?",
+        "Can you provide {name}'s IMDB ID?"
+    ],
+    "img size": [
+        "What is the size of {name}'s image?",
+        "What are the dimensions of {name}'s picture?",
+        "What are the specifications of {name}'s image?"
+    ],
+    "in office": [
+        "When was {name} in office?",
+        "What is {name}'s term of office?",
+        "During what period did {name} serve?"
+    ],
+    "incumbent": [
+        "Is {name} the current office holder?",
+        "Who is the current incumbent?",
+        "Is {name} the incumbent?"
+    ],
+    "influenced": [
+        "Who influenced {name}?",
+        "Who were {name}'s mentors or influences?",
+        "Tell me about {name}'s influences."
+    ],
+    "influences": [
+        "Who did {name} influence?",
+        "Whom did {name} influence?",
+        "Tell me about the people {name} influenced."
+    ],
+    "inicio": [
+        "When did {name}'s career start?",
+        "When did {name}'s journey begin?",
+        "What is {name}'s starting date?"
+    ],
+    "insignia": [
+        "What insignia is associated with {name}?",
+        "Describe the insignia used by {name}.",
+        "Can you tell me about the insignia of {name}?"
+    ],
+    "insigniacaption": [
+        "What is the caption for {name}'s insignia?",
+        "How is {name}'s insignia described?",
+        "What does the caption of {name}'s insignia say?"
+    ],
+    "insigniasize": [
+        "What is the size of {name}'s insignia?",
+        "How large is {name}'s insignia?",
+        "What are the dimensions of {name}'s insignia?"
+    ],
+    "institution": [
+        "What institution is {name} affiliated with?",
+        "Which institution does {name} belong to?",
+        "Name an institution {name} is associated with."
+    ],
+    "institutions": [
+        "List the institutions {name} is associated with.",
+        "What institutions has {name} been involved with?",
+        "Which institutions is {name} connected to?"
+    ],
+    "intl": [
+        "What is {name}'s international involvement?",
+        "Describe {name}'s international relations.",
+        "What is {name}'s role in international affairs?"
+    ],
+    "issue": [
+        "What issue is {name} known for?",
+        "What was the main issue concerning {name}?",
+        "Describe the central issue surrounding {name}."
+    ],
+    "jr": [
+        "Does {name} have a Jr. designation?",
+        "Is {name} known as {name} Jr.?",
+        "What is the Jr. suffix for {name}?"
+    ],
+    "jr/sr": [
+        "What is {name}'s Jr./Sr. designation?",
+        "How is {name}'s Jr./Sr. status indicated?",
+        "Does {name} use a Jr./Sr. suffix?"
+    ],
+    "jurisprudence": [
+        "What is {name}'s area of jurisprudence?",
+        "Describe {name}'s work in jurisprudence.",
+        "What is {name}'s expertise in jurisprudence?"
+    ],
+    "kazakh name": [
+        "What is {name}'s name in Kazakh?",
+        "How is {name} known in the Kazakh language?",
+        "What is the Kazakh version of {name}'s name?"
+    ],
+    "kids": [
+        "Does {name} have any children?",
+        "Who are {name}'s kids?",
+        "Tell me about {name}'s children."
+    ],
+    "king": [
+        "Is {name} a king?",
+        "Was {name} ever a king?",
+        "Is {name} known as a king?"
+    ],
+    "known": [
+        "What is {name} known for?",
+        "How is {name} known?",
+        "What is {name} known to have done?"
+    ],
+    "known as": [
+        "What is {name} known as?",
+        "What are {name}'s other names or aliases?",
+        "By what other names is {name} known?"
+    ],
+    "known for": [
+        "What is {name} known for?",
+        "What accomplishments is {name} known for?",
+        "What is {name} famous for?"
+    ],
+    "labelstyle": [
+        "What is the label style for {name}?",
+        "How is {name} labelled?",
+        "Describe the style of {name}'s label."
+    ],
+    "language": [
+        "What language does {name} speak?",
+        "What is {name}'s primary language?",
+        "Tell me about the language {name} uses."
+    ],
+    "languages": [
+        "What languages does {name} speak?",
+        "What languages is {name} fluent in?",
+        "List the languages spoken by {name}."
+    ],
+    "languages spoken": [
+        "What languages does {name} speak?",
+        "What languages are spoken by {name}?",
+        "List all the languages that {name} speaks."
+    ],
+    "languagesspoken": [
+        "What languages does {name} speak?",
+        "What languages is {name} fluent in?",
+        "Which languages does {name} use?"
+    ],
+    "later work": [
+        "What is {name}'s later work?",
+        "What did {name} do later in life?",
+        "Describe {name}'s later projects or work."
+    ],
+    "laterwork": [
+        "What is {name}'s later work?",
+        "What are {name}'s later career highlights?",
+        "Tell me about {name}'s later achievements."
+    ],
+    "leader": [
+        "Was {name} a leader?",
+        "Who was {name}'s leader?",
+        "What leadership roles did {name} hold?"
+    ],
+    "league": [
+        "What league is {name} associated with?",
+        "Which league was {name} a part of?",
+        "In what league did {name} play or work?"
+    ],
+    "legislativecouncil": [
+        "What legislative council was {name} a part of?",
+        "In what legislative council did {name} serve?",
+        "Tell me about {name}'s involvement in the legislative council."
+    ],
+    "lieutenant": [
+        "Who was {name}'s lieutenant?",
+        "Can you tell me the name of {name}'s lieutenant?",
+        "Was {name} a lieutenant to anyone? If so, who?"
+    ],
+    "lieutenant governor": [
+        "What is the name of {name}'s lieutenant governor?",
+        "Who served as {name}'s lieutenant governor?",
+        "Tell me about {name}'s lieutenant governor."
+    ],
+    "link": [
+        "What is the link associated with {name}?",
+        "Where can I find more information about {name} online?",
+        "Provide a link for additional information about {name}."
+    ],
+    "lived": [
+        "Where did {name} live?",
+        "What places did {name} call home?",
+        "Describe the places {name} lived in."
+    ],
+    "locality": [
+        "What is {name}'s locality?",
+        "Where is {name}'s locality located?",
+        "Tell me about the locality where {name} is from."
+    ],
+    "longd": [
+        "What is the longitude of {name}'s location?",
+        "What is {name}'s longitude coordinate?",
+        "Can you provide {name}'s longitude?"
+    ],
+    "lovers": [
+        "Who were {name}'s lovers?",
+        "Tell me about {name}'s romantic relationships.",
+        "Who did {name} have romantic relationships with?"
+    ],
+    "lugarnac": [
+        "What is {name}'s Lugarnac?",
+        "Can you explain the significance of {name}'s Lugarnac?",
+        "What is known about {name}'s Lugarnac?"
+    ],
+    "lunar birth year": [
+        "What was {name}'s lunar birth year?",
+        "When was {name} born according to the lunar calendar?",
+        "In what lunar year was {name} born?"
+    ],
+    "madh'hab": [
+        "What is {name}'s Madh'hab?",
+        "What is {name}'s school of Islamic jurisprudence?",
+        "To which Madh'hab did {name} adhere?"
+    ],
+    "main interests": [
+        "What were {name}'s main interests?",
+        "What did {name} enjoy doing in their free time?",
+        "Describe {name}'s passions and hobbies."
+    ],
+    "mainwidth": [
+        "What is the main width associated with {name}?",
+        "Can you provide the main width related to {name}?",
+        "What is the main width measurement for {name}?"
+    ],
+    "majority": [
+        "What is {name}'s majority?",
+        "What majority did {name} achieve?",
+        "In what context was {name}'s majority reached?"
+    ],
+    "majority birth date": [
+        "What is the birth date of {name}'s majority?",
+        "When was the majority of {name}'s group born?",
+        "Provide the birth date associated with {name}'s majority."
+    ],
+    "mame": [
+        "What is {name}'s mame?",
+        "What does {name}'s mame refer to?",
+        "Can you explain the meaning of {name}'s mame?"
+    ],
+    "managerclubs": [
+        "Which clubs did {name} manage?",
+        "What clubs were managed by {name}?",
+        "List the clubs under {name}'s management."
+    ],
+    "manageryears": [
+        "During which years did {name} manage?",
+        "What years did {name}'s management span?",
+        "Over what period did {name} serve as a manager?"
+    ],
+    "marriage date": [
+        "When did {name} get married?",
+        "What is {name}'s marriage date?",
+        "On what date did {name}'s marriage take place?"
+    ],
+    "married to": [
+        "Who was {name} married to?",
+        "Whom did {name} marry?",
+        "Tell me about {name}'s spouse."
+    ],
+    "marshal native name": [
+        "What is {name}'s native name as a marshal?",
+        "What is {name}'s marshal's name in their native language?",
+        "How is {name} known as a marshal in their native tongue?"
+    ],
+    "mawards": [
+        "What awards did {name} receive?",
+        "What awards has {name} been given?",
+        "List the awards received by {name}."
+    ],
+    "mayor": [
+        "Who was {name}'s mayor?",
+        "Who served as mayor during {name}'s time?",
+        "Tell me about the mayor during {name}'s period."
+    ],
+    "medals": [
+        "What medals did {name} earn?",
+        "What medals were awarded to {name}?",
+        "List the medals {name} received."
+    ],
+    "military": [
+        "What was {name}'s military service like?",
+        "What was {name}'s role in the military?",
+        "Describe {name}'s military career."
+    ],
+    "military blank": [
+        "What military roles did {name} play?",
+        "Tell me about {name}'s military service.",
+        "Can you provide details on {name}'s military background?"
+    ],
+    "military data": [
+        "What military information is available about {name}?",
+        "What are the key facts regarding {name}'s military career?",
+        "Describe {name}'s military data."
+    ],
+    "minister": [
+        "Who was {name}'s minister?",
+        "What ministerial roles did {name} hold?",
+        "In what capacity did {name} serve as a minister?"
+    ],
+    "minister from": [
+        "Which ministry did {name} lead?",
+        "Where did {name}'s ministerial position originate from?",
+        "What was the origin of {name}'s ministerial appointment?"
+    ],
+    "ministry": [
+        "What ministry was {name} associated with?",
+        "What was the nature of {name}'s work in the ministry?",
+        "Describe {name}'s involvement with the ministry."
+    ],
+    "minority leader": [
+        "Was {name} ever a minority leader?",
+        "If so, what was {name}'s role as a minority leader?",
+        "What is known about {name}'s time as a minority leader?"
+    ],
+    "misc": [
+        "What miscellaneous information exists about {name}?",
+        "What other details are available for {name}?",
+        "Can you provide any additional information on {name}?"
+    ],
+    "mll team": [
+        "What team did {name} play for in the MLL?",
+        "What was {name}'s involvement in the MLL team?",
+        "Describe {name}'s role in their MLL team."
+    ],
+    "mna": [
+        "Was {name} a member of the National Assembly?",
+        "In what context was {name} an MNA?",
+        "What is known about {name}'s time as an MNA?"
+    ],
+    "module": [
+        "What modules was {name} associated with?",
+        "What modules did {name} develop or use?",
+        "Describe {name}'s involvement with different modules."
+    ],
+    "momarch": [
+        "Who was {name}'s monarch?",
+        "What was {name}'s relationship with their monarch?",
+        "Describe {name}'s connection to their monarch."
+    ],
+    "monarch": [
+        "Who was the monarch during {name}'s lifetime?",
+        "What monarch reigned during {name}'s time?",
+        "Tell me about the monarch that ruled during {name}'s era."
+    ],
+    "monarchs": [
+        "Which monarchs were contemporary with {name}?",
+        "What monarchs were significant to {name}'s life?",
+        "How were {name} and the monarchs of the era related?"
+    ],
+    "monuments": [
+        "Are there any monuments dedicated to {name}?",
+        "What monuments are associated with {name}?",
+        "Tell me about any monuments related to {name}."
+    ],
+    "mother": [
+        "Who was {name}'s mother?",
+        "What is known about {name}'s mother?",
+        "Describe {name}'s relationship with their mother."
+    ],
+    "mother tongue": [
+        "What was {name}'s mother tongue?",
+        "What language did {name} speak natively?",
+        "Describe {name}'s native language."
+    ],
+    "mothert": [
+        "What was {name}'s mother tongue?",
+        "What language did {name} speak natively?",
+        "Describe {name}'s native language."
+    ],
+    "mothertongue": [
+        "What was {name}'s mother tongue?",
+        "What language did {name} speak natively?",
+        "Describe {name}'s native language."
+    ],
+    "movement": [
+        "What movements was {name} involved in?",
+        "What movements did {name} support or lead?",
+        "Describe {name}'s role in various movements."
+    ],
+    "mp": [
+        "Was {name} a Member of Parliament?",
+        "If so, what was {name}'s role as an MP?",
+        "Tell me about {name}'s time as a Member of Parliament."
+    ],
+    "nam": [
+        "What is {name}'s full name?",
+        "What other names did {name} use?",
+        "How should {name} be formally addressed?"
+    ],
+    "name": [
+        "What is {name}'s full name?",
+        "What is {name}'s given name?",
+        "What names are associated with {name}?"
+    ],
+    "namedata": [
+        "What name information is available on {name}?",
+        "What are the different variations of {name}'s name?",
+        "Provide details about {name}'s name."
+    ],
+    "natine name lang": [
+        "In what language is {name}'s native name?",
+        "What language is {name}'s birth name in?",
+        "What is the language of {name}'s original name?"
+    ],
+    "nationalcaps": [
+        "What national capitals were important to {name}?",
+        "Which national capitals did {name} visit or reside in?",
+        "Describe {name}'s connections to various national capitals."
+    ],
+    "nationalfilmawards": [
+        "What national film awards did {name} win?",
+        "Tell me about {name}'s National Film Awards.",
+        "List {name}'s achievements in national film awards."
+    ],
+    "nationalgoals": [
+        "How many national goals did {name} score?",
+        "What were {name}'s contributions to national goals?",
+        "Can you provide information on {name}'s national goals?"
+    ],
+    "nationality": [
+        "What is {name}'s nationality?",
+        "Where is {name} from?",
+        "Which country does {name} belong to?"
+    ],
+    "nationalteam": [
+        "Which national team did {name} play for?",
+        "Was {name} a member of any national team?",
+        "{name} represented which national team?"
+    ],
+    "nationalty": [
+        "What is {name}'s nationality?",
+        "Tell me about {name}'s national identity.",
+        "What country does {name} represent?"
+    ],
+    "nationalyears": [
+        "What years did {name} serve nationally?",
+        "During what years was {name} involved in national affairs?",
+        "In what years did {name}'s national service take place?"
+    ],
+    "native": [
+        "Where did {name} originally come from?",
+        "What is {name}'s place of origin?",
+        "What is {name}'s native region?"
+    ],
+    "native lang": [
+        "What is {name}'s native language?",
+        "What language did {name} speak natively?",
+        "Tell me about {name}'s first language."
+    ],
+    "native lang name": [
+        "What was the name of {name}'s native language?",
+        "What is the name of the language {name} spoke natively?",
+        "Can you tell me the name of {name}'s native language?"
+    ],
+    "native name": [
+        "What was {name}'s native name?",
+        "How was {name} known in their native language?",
+        "What is {name}'s name in their native tongue?"
+    ],
+    "native name el": [
+        "What was {name}'s native name (in Greek)?",
+        "How was {name} known by their native name in Greek?",
+        "Can you provide {name}'s native name in Greek?"
+    ],
+    "native name lang": [
+        "In which language was {name}'s native name?",
+        "What language is {name}'s native name in?",
+        "Tell me the language of {name}'s native name."
+    ],
+    "native names": [
+        "What are {name}'s native names?",
+        "What different names did {name} have in their native language?",
+        "What are all the known native names of {name}?"
+    ],
+    "nbirth place": [
+        "Where was {name} born?",
+        "What is {name}'s birthplace?",
+        "What city was {name} born in?"
+    ],
+    "needsphoto": [
+        "Is there a photo available for {name}?",
+        "Does {name} need a photo?",
+        "Should we include a photo of {name}?"
+    ],
+    "nephew": [
+        "Who is {name}'s nephew?",
+        "Does {name} have a nephew?",
+        "Can you name a nephew of {name}?"
+    ],
+    "networth": [
+        "What is {name}'s net worth?",
+        "How much money does {name} have?",
+        "What is the estimated net worth of {name}?"
+    ],
+    "nick": [
+        "What is {name}'s nickname?",
+        "How is {name} also known?",
+        "What is a common nickname for {name}?"
+    ],
+    "nick names": [
+        "What are {name}'s nicknames?",
+        "What nicknames did {name} use?",
+        "What different names was {name} known by?"
+    ],
+    "nickname": [
+        "What was {name}'s nickname?",
+        "Did {name} have a nickname?",
+        "What is {name}'s common nickname?"
+    ],
+    "nicknames": [
+        "What nicknames did {name} have?",
+        "What were {name}'s various nicknames?",
+        "Tell me all the nicknames used for {name}."
+    ],
+    "niece": [
+        "Who is {name}'s niece?",
+        "Does {name} have any nieces?",
+        "Can you name a niece of {name}?"
+    ],
+    "nombre": [
+        "What is {name}'s name?",
+        "How is {name} called?",
+        "What is the name of {name}?"
+    ],
+    "nominated": [
+        "What awards was {name} nominated for?",
+        "Was {name} nominated for any awards?",
+        "List the awards {name} was nominated for."
+    ],
+    "nominater": [
+        "Who nominated {name}?",
+        "By whom was {name} nominated?",
+        "Tell me about the person who nominated {name}."
+    ],
+    "nominator": [
+        "Who nominated {name}?",
+        "Can you tell me the name of {name}'s nominator?",
+        "What is known about {name}'s nominator?"
+    ],
+    "nominee": [
+        "Was {name} a nominee for any awards?",
+        "What awards was {name} nominated for?",
+        "In what contexts was {name} a nominee?"
+    ],
+    "notability": [
+        "What made {name} a notable figure?",
+        "Why is {name} considered notable?",
+        "What aspects of {name}'s life or work contributed to their notability?"
+    ],
+    "notable": [
+        "What made {name} notable?",
+        "What are some notable achievements of {name}?",
+        "Why is {name} considered a notable person?"
+    ],
+    "notable awards": [
+        "What notable awards did {name} win?",
+        "What are some of {name}'s notable awards and recognitions?",
+        "Can you list {name}'s notable awards?"
+    ],
+    "notable works": [
+        "What are {name}'s most notable works?",
+        "What works made {name} famous?",
+        "Tell me about {name}'s notable works and contributions."
+    ],
+    "notableworks": [
+        "What are {name}'s notable works?",
+        "What are some of {name}'s significant works?",
+        "List {name}'s notable works."
+    ],
+    "note": [
+        "Is there any additional note about {name}?",
+        "What is noteworthy about {name}?",
+        "What note is there on {name}?"
+    ],
+    "notes": [
+        "What notes are available about {name}?",
+        "Are there any additional notes about {name}'s life or career?",
+        "What are the significant notes regarding {name}?"
+    ],
+    "number of terms": [
+        "How many terms did {name} serve?",
+        "For how many terms was {name} in office?",
+        "What is the total number of terms {name} served?"
+    ],
+    "occupation": [
+        "What was {name}'s occupation?",
+        "What profession did {name} work in?",
+        "What was {name}'s main job?"
+    ],
+    "occupation profession": [
+        "What was {name}'s profession?",
+        "What was {name}'s occupation and profession?",
+        "Describe {name}'s professional life."
+    ],
+    "ocupation": [
+        "What was {name}'s occupation?",
+        "What did {name} do for a living?",
+        "Can you tell me about {name}'s occupation?"
+    ],
+    "odia": [
+        "What is {name}'s connection to Odia culture?",
+        "What is known about {name}'s Odia heritage?",
+        "How does {name}'s work relate to Odia culture?"
+    ],
+    "office": [
+        "What office did {name} hold?",
+        "What position did {name} occupy?",
+        "What was {name}'s office?"
+    ],
+    "office name": [
+        "What was the name of the office {name} held?",
+        "What is the official name of the office {name} held?",
+        "What was {name}'s office called?"
+    ],
+    "office predecessor": [
+        "Who preceded {name} in office?",
+        "Who was {name}'s predecessor in their office?",
+        "Can you name {name}'s office predecessor?"
+    ],
+    "office successor": [
+        "Who succeeded {name} in office?",
+        "Who replaced {name} in their position?",
+        "Who followed {name} in their office?"
+    ],
+    "office.": [
+        "What office did {name} hold?",
+        "What position did {name} occupy?",
+        "What was {name}'s office?"
+    ],
+    "officee": [
+        "What office did {name} hold?",
+        "What position did {name} occupy?",
+        "What was {name}'s office?"
+    ],
+    "officeend": [
+        "When did {name}'s tenure in office end?",
+        "What was the end date of {name}'s term?",
+        "When did {name}'s time in office conclude?"
+    ],
+    "offices": [
+        "What offices did {name} hold?",
+        "What positions did {name} occupy?",
+        "What offices were held by {name}?"
+    ],
+    "offices held": [
+        "What offices did {name} hold?",
+        "What positions did {name} occupy throughout their career?",
+        "List the offices held by {name}."
+    ],
+    "officesheld": [
+        "What offices did {name} hold?",
+        "What positions did {name} occupy?",
+        "List the offices {name} held."
+    ],
+    "officestart": [
+        "When did {name}'s term in office begin?",
+        "What was the start date of {name}'s term?",
+        "When did {name}'s time in office commence?"
+    ],
+    "official residence": [
+        "What is {name}'s official residence?",
+        "Where is {name}'s official residence located?",
+        "Tell me about {name}'s official residence."
+    ],
+    "offspring": [
+        "Who are {name}'s offspring?",
+        "Did {name} have any offspring?",
+        "Can you list {name}'s children?"
+    ],
+    "opponent": [
+        "Who was {name}'s opponent?",
+        "Which opponent did {name} face?",
+        "Tell me about {name}'s opponent in the competition."
+    ],
+    "opponents": [
+        "Who were {name}'s opponents?",
+        "List {name}'s opponents.",
+        "Can you name {name}'s opponents?"
+    ],
+    "ordained": [
+        "Was {name} ordained?",
+        "When was {name} ordained?",
+        "Tell me about {name}'s ordination."
+    ],
+    "ordained by": [
+        "Who ordained {name}?",
+        "By whom was {name} ordained?",
+        "Who was {name} ordained by?"
+    ],
+    "order": [
+        "What order did {name} belong to?",
+        "Which order was {name} a member of?",
+        "Describe the order to which {name} belonged."
+    ],
+    "order office": [
+        "What order office did {name} hold?",
+        "What was {name}'s order office?",
+        "Tell me about {name}'s position in the order."
+    ],
+    "ordination": [
+        "When did {name}'s ordination take place?",
+        "Where did {name}'s ordination happen?",
+        "Describe {name}'s ordination."
+    ],
+    "ordination reason": [
+        "Why was {name} ordained?",
+        "What was the reason for {name}'s ordination?",
+        "What prompted {name}'s ordination?"
+    ],
+    "organization": [
+        "Which organization was {name} associated with?",
+        "What organization did {name} belong to?",
+        "Name an organization that {name} was part of."
+    ],
+    "origin": [
+        "What is {name}'s origin?",
+        "Where did {name} originate from?",
+        "Tell me about the origins of {name}."
+    ],
+    "other": [
+        "What other information is available about {name}?",
+        "Are there any other details known about {name}?",
+        "Tell me anything else about {name}."
+    ],
+    "other name": [
+        "What other name did {name} use?",
+        "Did {name} have another name?",
+        "What was another name for {name}?"
+    ],
+    "other names": [
+        "What other names did {name} go by?",
+        "What were {name}'s other names?",
+        "List {name}'s other names."
+    ],
+    "other party": [
+        "Who was {name}'s other party?",
+        "What other party was {name} involved with?",
+        "Can you name {name}'s other party?"
+    ],
+    "other post": [
+        "What other post did {name} hold?",
+        "Did {name} hold any other posts?",
+        "What was {name}'s other position?"
+    ],
+    "other titles": [
+        "What other titles did {name} have?",
+        "What were {name}'s other titles?",
+        "List {name}'s other titles."
+    ],
+    "othername": [
+        "What is {name}'s other name?",
+        "Did {name} have another name?",
+        "What was {name}'s other name?"
+    ],
+    "othernames": [
+        "What are {name}'s other names?",
+        "What were {name}'s other names?",
+        "List all of {name}'s other names."
+    ],
+    "otherparty": [
+        "What other party was {name} affiliated with?",
+        "Who was {name}'s other party?",
+        "Name {name}'s other party."
+    ],
+    "otherpary": [
+        "What other party was {name} involved in?",
+        "Was {name} associated with another party?",
+        "Can you tell me about {name}'s other party involvement?"
+    ],
+    "paf": [
+        "What is {name}'s PAF?",
+        "What is known about {name}'s PAF?",
+        "Tell me about {name}'s PAF."
+    ],
+    "parent": [
+        "Who was {name}'s parent?",
+        "Who is {name}'s parent?",
+        "Tell me about {name}'s parent."
+    ],
+    "parents": [
+        "Who were {name}'s parents?",
+        "What can you tell me about {name}'s parents?",
+        "Name {name}'s parents."
+    ],
+    "parliamen": [
+        "What parliament did {name} serve in?",
+        "In which parliament was {name} a member?",
+        "Tell me about {name}'s parliamentary career."
+    ],
+    "parliament": [
+        "What was {name}'s role in parliament?",
+        "Did {name} serve in parliament? If so, when?",
+        "What is {name}'s history with parliament?"
+    ],
+    "part": [
+        "What part did {name} play in this event?",
+        "How was {name} involved?",
+        "Describe {name}'s contribution to this."
+    ],
+    "partido": [
+        "What party did {name} belong to?",
+        "Which partido was {name} affiliated with?",
+        "To which partido did {name} pledge allegiance?"
+    ],
+    "partner": [
+        "Who is {name}'s partner?",
+        "Tell me about {name}'s partner.",
+        "What is known about {name}'s relationship with their partner?"
+    ],
+    "party": [
+        "What political party did {name} represent?",
+        "Which party was {name} associated with?",
+        "What was {name}'s role in their political party?"
+    ],
+    "party election": [
+        "What was {name}'s role in the party election?",
+        "How did {name} perform in the party election?",
+        "Tell me about {name}'s involvement in the party election."
+    ],
+    "party position": [
+        "What position did {name} hold within their party?",
+        "What was {name}'s standing in their political party?",
+        "Describe {name}'s role and responsibilities within their party."
+    ],
+    "pary": [
+        "What party was {name} a member of?",
+        "What is {name}'s affiliation with any political party?",
+        "Which party did {name} represent?"
+    ],
+    "past": [
+        "What is notable about {name}'s past?",
+        "Describe {name}'s past experiences.",
+        "Tell me about {name}'s background."
+    ],
+    "peakrating": [
+        "What was {name}'s peak rating?",
+        "When did {name} achieve their peak rating?",
+        "How high did {name}'s rating reach?"
+    ],
+    "period": [
+        "What is the time period associated with {name}?",
+        "When did {name}'s relevant period occur?",
+        "Over what time period was {name} active?"
+    ],
+    "phone": [
+        "What is {name}'s phone number?",
+        "How can I contact {name} by phone?",
+        "Where can I find {name}'s phone number?"
+    ],
+    "pic size": [
+        "What is the standard size for {name}'s picture?",
+        "What are the recommended dimensions for {name}'s image?",
+        "How big should {name}'s picture be?"
+    ],
+    "place": [
+        "Where did this event involving {name} take place?",
+        "Where is this place related to {name} located?",
+        "What is the location associated with {name}?"
+    ],
+    "place death": [
+        "Where did {name} die?",
+        "What is {name}'s place of death?",
+        "In what location did {name} pass away?"
+    ],
+    "place of birth": [
+        "Where was {name} born?",
+        "What is {name}'s birthplace?",
+        "In what location was {name} born?"
+    ],
+    "placeofburial": [
+        "Where is {name} buried?",
+        "What is {name}'s place of burial?",
+        "Where is {name}'s grave located?"
+    ],
+    "placeofburial label": [
+        "What is the label for {name}'s place of burial?",
+        "How is {name}'s burial place identified?",
+        "What is the name of {name}'s burial site?"
+    ],
+    "political": [
+        "What is {name}'s political background?",
+        "How would you describe {name}'s political involvement?",
+        "Tell me about {name}'s political life."
+    ],
+    "political ideology": [
+        "What is {name}'s political ideology?",
+        "What political beliefs does {name} hold?",
+        "Which political ideology best describes {name}?"
+    ],
+    "political office": [
+        "What political office did {name} hold?",
+        "What is {name}'s political office history?",
+        "What political position(s) did {name} occupy?"
+    ],
+    "political party": [
+        "What political party did {name} belong to?",
+        "Which party did {name} represent?",
+        "What party was {name} affiliated with?"
+    ],
+    "politicalparty": [
+        "What political party was {name} a member of?",
+        "Which political party did {name} support?",
+        "To which political party did {name} belong?"
+    ],
+    "politician": [
+        "Was {name} a politician?",
+        "Is {name} known as a politician?",
+        "Tell me about {name}'s career as a politician."
+    ],
+    "portals": [
+        "What portals is {name} associated with?",
+        "Tell me about {name}'s involvement in different portals.",
+        "Can you list the portals related to {name}?"
+    ],
+    "portfolio": [
+        "What is {name}'s investment portfolio like?",
+        "Describe {name}'s portfolio.",
+        "What does {name}'s portfolio consist of?"
+    ],
+    "portfolios": [
+        "What are {name}'s various portfolios?",
+        "Describe {name}'s portfolios in detail.",
+        "List the portfolios held by {name}."
+    ],
+    "portrait": [
+        "Where can I find a portrait of {name}?",
+        "Is there a well-known portrait of {name}?",
+        "Describe {name}'s portrait."
+    ],
+    "position": [
+        "What is {name}'s current position?",
+        "What position does {name} hold?",
+        "Describe {name}'s professional position."
+    ],
+    "position or quorum": [
+        "What is {name}'s position or quorum?",
+        "Describe {name}'s position or quorum in the organization.",
+        "What role does {name} play regarding the position or quorum?"
+    ],
+    "post": [
+        "What is {name}'s post?",
+        "What post does {name} occupy?",
+        "Describe {name}'s professional post."
+    ],
+    "postdeegre": [
+        "What post-degree qualifications does {name} have?",
+        "Does {name} have any post-degree qualifications?",
+        "Tell me about {name}'s post-degree education."
+    ],
+    "postgrad": [
+        "What postgraduate studies did {name} undertake?",
+        "Did {name} pursue any postgraduate studies?",
+        "Describe {name}'s postgraduate education."
+    ],
+    "prececessor": [
+        "Who was {name}'s prececessor?",
+        "Who preceded {name} in their role?",
+        "Can you name {name}'s prececessor?"
+    ],
+    "preceded": [
+        "Who preceded {name}?",
+        "By whom was {name} preceded?",
+        "In what context was {name} preceded?"
+    ],
+    "preceding": [
+        "What preceded {name}'s current position?",
+        "What events preceded {name}'s actions?",
+        "Can you describe the events preceding {name}'s involvement?"
+    ],
+    "precessor": [
+        "Who was {name}'s precessor?",
+        "Who came before {name} in this role?",
+        "Name {name}'s precessor."
+    ],
+    "predeccesor": [
+        "Who was {name}'s predeccesor?",
+        "Who held the position before {name}?",
+        "Can you identify {name}'s predeccesor?"
+    ],
+    "predeccessor": [
+        "Who was {name}'s predecessor?",
+        "Who came before {name} in this position?",
+        "Name {name}'s predecessor."
+    ],
+    "predecesor": [
+        "Who was {name}'s predecesor?",
+        "Who preceded {name} in their role?",
+        "Can you name {name}'s predecesor?"
+    ],
+    "predecessor": [
+        "Who was {name}'s predecessor?",
+        "Who held the position before {name}?",
+        "Tell me about {name}'s predecessor."
+    ],
+    "predecessor successor": [
+        "Who were {name}'s predecessor and successor?",
+        "Who preceded and succeeded {name} in their role?",
+        "Can you name {name}'s predecessor and successor?"
+    ],
+    "predecessor!": [
+        "Who was {name}'s predecessor?",
+        "Who came before {name} in this role?",
+        "Identify {name}'s predecessor."
+    ],
+    "predecessors": [
+        "Who were {name}'s predecessors?",
+        "Who came before {name} in this position?",
+        "List {name}'s predecessors."
+    ],
+    "prededed": [
+        "Who or what preceded {name}?",
+        "What came before {name} in this sequence?",
+        "Can you describe what preceded {name}?"
+    ],
+    "predessor": [
+        "Who was {name}'s predessor?",
+        "Who came before {name}?",
+        "Name {name}'s predessor."
+    ],
+    "prefix": [
+        "What prefix is associated with {name}?",
+        "Does {name} have any associated prefixes?",
+        "Describe any prefixes associated with {name}."
+    ],
+    "premier": [
+        "Was {name} a premier?",
+        "When was {name} the premier?",
+        "Tell me about {name}'s time as premier."
+    ],
+    "presecessor": [
+        "Who was {name}'s presecessor?",
+        "Who preceded {name} in their role?",
+        "Identify {name}'s presecessor."
+    ],
+    "president": [
+        "Who was {name}'s president?",
+        "What is known about {name}'s time as president?",
+        "Can you tell me about {name}'s experience as president?"
+    ],
+    "presidente": [
+        "Who was {name}'s presidente?",
+        "What is known about {name}'s time as presidente?",
+        "Can you tell me about {name}'s experience as presidente?"
+    ],
+    "presidingofficer": [
+        "Who was {name}'s presiding officer?",
+        "What is known about {name}'s role as presiding officer?",
+        "Can you tell me about {name}'s experience as presiding officer?"
+    ],
+    "previous": [
+        "What was {name}'s previous role?",
+        "Can you describe {name}'s previous experience?",
+        "What did {name} do before this?"
+    ],
+    "previous post": [
+        "What was {name}'s previous post?",
+        "Can you describe {name}'s previous position?",
+        "What did {name} do before this position?"
+    ],
+    "prieminister": [
+        "Who was {name}'s prime minister?",
+        "What is known about {name}'s time as prime minister?",
+        "Can you tell me about {name}'s experience as prime minister?"
+    ],
+    "prime minister": [
+        "Who was {name}'s prime minister?",
+        "What is known about {name}'s time as prime minister?",
+        "Can you tell me about {name}'s experience as prime minister?"
+    ],
+    "primeminister": [
+        "Who was {name}'s prime minister?",
+        "What is known about {name}'s time as prime minister?",
+        "Can you tell me about {name}'s experience as prime minister?"
+    ],
+    "primeministerc": [
+        "Who was {name}'s prime minister?",
+        "What is known about {name}'s time as prime minister?",
+        "Can you tell me about {name}'s experience as prime minister?"
+    ],
+    "primeminster": [
+        "Who was {name}'s prime minister?",
+        "What is known about {name}'s time as prime minister?",
+        "Can you tell me about {name}'s experience as prime minister?"
+    ],
+    "prior term": [
+        "What was {name}'s prior term?",
+        "Can you describe {name}'s previous term?",
+        "What did {name} do in their previous term?"
+    ],
+    "prizes": [
+        "What prizes did {name} win?",
+        "What awards did {name} receive?",
+        "Tell me about {name}'s prizes and awards."
+    ],
+    "profesion": [
+        "What was {name}'s profession?",
+        "What did {name} do for a living?",
+        "Tell me about {name}'s professional life."
+    ],
+    "profession": [
+        "What was {name}'s profession?",
+        "What did {name} do for a living?",
+        "Tell me about {name}'s professional life."
+    ],
+    "professional": [
+        "What was {name}'s professional background?",
+        "What is known about {name}'s professional life?",
+        "How did {name}'s professional experience shape their career?"
+    ],
+    "professsion": [
+        "What was {name}'s profession?",
+        "What did {name} do for a living?",
+        "Tell me about {name}'s professional life."
+    ],
+    "profile": [
+        "Tell me about {name}'s profile.",
+        "What is {name}'s background?",
+        "Give a summary of {name}'s life and work."
+    ],
+    "project": [
+        "What projects was {name} involved in?",
+        "Describe {name}'s notable projects.",
+        "What projects did {name} lead or contribute to?"
+    ],
+    "provost": [
+        "Who was {name}'s provost?",
+        "What is known about {name}'s relationship with their provost?",
+        "Can you tell me about {name}'s experience with their provost?"
+    ],
+    "prpresident": [
+        "Who was {name}'s president?",
+        "What is known about {name}'s time as president?",
+        "Can you tell me about {name}'s experience as president?"
+    ],
+    "pseudonym": [
+        "Did {name} use a pseudonym?",
+        "What pseudonym(s) did {name} use?",
+        "What are {name}'s known pseudonyms?"
+    ],
+    "publication": [
+        "What publications is {name} known for?",
+        "What did {name} publish?",
+        "Tell me about {name}'s publications."
+    ],
+    "publisher": [
+        "Who published {name}'s works?",
+        "Who was {name}'s publisher?",
+        "Tell me about {name}'s relationship with their publisher."
+    ],
+    "qualification": [
+        "What qualifications did {name} have?",
+        "What degrees did {name} earn?",
+        "What is known about {name}'s educational background?"
+    ],
+    "quote": [
+        "What are some famous quotes by {name}?",
+        "What is a notable quote by {name}?",
+        "Can you share a memorable quote from {name}?"
+    ],
+    "race": [
+        "What is {name}'s race?",
+        "Can you tell me {name}'s race?",
+        "To what race did {name} belong?"
+    ],
+    "rank": [
+        "What rank did {name} hold?",
+        "What was {name}'s rank?",
+        "Tell me about {name}'s rank."
+    ],
+    "region": [
+        "What region is {name} associated with?",
+        "Which region did {name} belong to?",
+        "{name} is associated with what region?"
+    ],
+    "reign": [
+        "When did {name}'s reign take place?",
+        "Describe the period of {name}'s reign.",
+        "How long was {name}'s reign?"
+    ],
+    "relation": [
+        "What was {name}'s relationship to this person?",
+        "How was {name} related to them?",
+        "Describe the relationship between {name} and this individual."
+    ],
+    "relations": [
+        "Who were {name}'s relations?",
+        "Tell me about {name}'s family relations.",
+        "What were {name}'s significant relationships?"
+    ],
+    "relative": [
+        "Who was a relative of {name}?",
+        "Name one of {name}'s relatives.",
+        "Can you tell me about a relative of {name}?"
+    ],
+    "relatives": [
+        "Who were {name}'s relatives?",
+        "List {name}'s known relatives.",
+        "Tell me about {name}'s relatives."
+    ],
+    "relavites": [
+        "Who were {name}'s relatives?",
+        "List {name}'s known relatives.",
+        "Tell me about {name}'s relatives."
+    ],
+    "relgion": [
+        "What was {name}'s religion?",
+        "What religion did {name} practice?",
+        "Tell me {name}'s religious background."
+    ],
+    "religion": [
+        "What religion did {name} follow?",
+        "What is {name}'s religion?",
+        "To what religion did {name} adhere?"
+    ],
+    "religi\u00f3n": [
+        "What religion did {name} follow?",
+        "What is {name}'s religion?",
+        "To what religion did {name} adhere?"
+    ],
+    "repec id": [
+        "What is {name}'s REPEC ID?",
+        "What is the REPEC ID for {name}?",
+        "Can you provide {name}'s REPEC ID?"
+    ],
+    "repec prefix": [
+        "What is {name}'s REPEC prefix?",
+        "What's the REPEC prefix associated with {name}?",
+        "Can you give me {name}'s REPEC prefix?"
+    ],
+    "republic": [
+        "Which republic was {name} connected to?",
+        "What is {name}'s association with any republic?",
+        "What republic is {name} known for?"
+    ],
+    "residence": [
+        "Where did {name} reside?",
+        "What was {name}'s residence?",
+        "Tell me about {name}'s place of residence."
+    ],
+    "residence address": [
+        "What was {name}'s residence address?",
+        "Where did {name} live specifically?",
+        "Can you provide {name}'s address?"
+    ],
+    "residence term start": [
+        "When did {name}'s residence term begin?",
+        "What's the start date of {name}'s residency?",
+        "When did {name}'s residency term commence?"
+    ],
+    "residency": [
+        "Where did {name} reside?",
+        "What places did {name} call home?",
+        "Describe {name}'s residency."
+    ],
+    "residene": [
+        "Where did {name} reside?",
+        "What was {name}'s place of residence?",
+        "Tell me about {name}'s residence."
+    ],
+    "resisdence": [
+        "Where did {name} reside?",
+        "What was {name}'s place of residence?",
+        "Tell me about {name}'s residence."
+    ],
+    "resting place": [
+        "Where is {name}'s resting place?",
+        "Where is {name} buried?",
+        "What is the location of {name}'s resting place?"
+    ],
+    "resting place coordinates": [
+        "What are the coordinates of {name}'s resting place?",
+        "Where exactly is {name} buried?",
+        "Can you provide the coordinates for {name}'s grave?"
+    ],
+    "resting place residence": [
+        "Where was {name}'s resting place located?",
+        "Describe the location of {name}'s final resting place.",
+        "Tell me about the residence of {name}'s resting place."
+    ],
+    "restingplace": [
+        "Where is {name}'s resting place located?",
+        "Where is {name} buried or interred?",
+        "What is the location of {name}'s final resting place?"
+    ],
+    "restingplacecoordinates": [
+        "What are the coordinates of {name}'s resting place?",
+        "Where exactly is {name} buried?",
+        "Can you provide the coordinates for {name}'s final resting place?"
+    ],
+    "restingplacelatd": [
+        "What is the latitude and longitude of {name}'s resting place?",
+        "Where is {name}'s grave located, in terms of latitude and longitude?",
+        "Can you give me the latd for {name}'s resting place?"
+    ],
+    "retired": [
+        "When did {name} retire?",
+        "Was {name} ever retired?",
+        "What is {name}'s retirement status?"
+    ],
+    "riding": [
+        "What riding was {name} associated with?",
+        "In what riding did {name} serve?",
+        "Can you tell me about {name}'s riding?"
+    ],
+    "right thumb   caption": [
+        "What is the caption for the image of {name}'s right thumb?",
+        "Describe the caption for {name}'s right thumb picture.",
+        "Tell me about the caption associated with the image of {name}'s right thumb."
+    ],
+    "s/o": [
+        "Who is {name}'s significant other?",
+        "Is {name}'s significant other known?",
+        "Tell me about {name}'s spouse or significant other."
+    ],
+    "salary": [
+        "What was {name}'s salary?",
+        "How much did {name} earn?",
+        "Can you provide information on {name}'s salary?"
+    ],
+    "school": [
+        "What school did {name} attend?",
+        "Where did {name} receive their education?",
+        "Tell me about {name}'s schooling."
+    ],
+    "school tradition": [
+        "What school traditions did {name} participate in?",
+        "What are some notable school traditions {name} was involved in?",
+        "Describe some school traditions associated with {name}'s school experience."
+    ],
+    "schooling": [
+        "What was {name}'s educational background?",
+        "Describe {name}'s schooling.",
+        "How was {name}'s education?"
+    ],
+    "seal": [
+        "What seal is associated with {name}?",
+        "What seal is {name} known for?",
+        "Can you tell me about a seal associated with {name}?"
+    ],
+    "seat": [
+        "What seat did {name} hold?",
+        "Where was {name}'s seat located?",
+        "Tell me about the seat {name} occupied."
+    ],
+    "secondvicepresident": [
+        "Who served as {name}'s second vice president?",
+        "Did {name} have a second vice president?",
+        "Can you tell me about {name}'s second vice president?"
+    ],
+    "secretary": [
+        "Who was {name}'s secretary?",
+        "Did {name} have a secretary?",
+        "Tell me about {name}'s secretary."
+    ],
+    "secretary general": [
+        "Who was {name}'s secretary general?",
+        "Did {name} have a secretary general?",
+        "Tell me about the secretary general who worked with {name}."
+    ],
+    "sect": [
+        "What sect was {name} associated with?",
+        "What religious sect did {name} belong to?",
+        "Can you tell me about {name}'s religious sect?"
+    ],
+    "sentence": [
+        "What sentence did {name} receive?",
+        "What was the outcome of {name}'s trial?",
+        "Describe the sentence given to {name}."
+    ],
+    "sentenced": [
+        "What crimes was {name} sentenced for?",
+        "What was {name} sentenced to?",
+        "When and for what was {name} sentenced?"
+    ],
+    "sepulchre": [
+        "Where is {name}'s sepulchre located?",
+        "What is known about {name}'s sepulchre?",
+        "Tell me about {name}'s sepulchre."
+    ],
+    "service": [
+        "What kind of service did {name} perform?",
+        "In what capacity did {name} serve?",
+        "Describe {name}'s service."
+    ],
+    "service years": [
+        "What were {name}'s years of service?",
+        "How many years did {name} serve?",
+        "When did {name}'s service begin and end?"
+    ],
+    "service/branch": [
+        "What branch of service was {name} in?",
+        "In what service branch did {name} serve?",
+        "What was {name}'s service branch?"
+    ],
+    "servicenumber": [
+        "What was {name}'s service number?",
+        "Can you provide {name}'s service number?",
+        "What is {name}'s service number?"
+    ],
+    "serviceyears": [
+        "How many years did {name}'s service last?",
+        "For how long did {name} serve?",
+        "What is the duration of {name}'s service?"
+    ],
+    "serviceyeras": [
+        "How many years did {name} serve?",
+        "What was the length of {name}'s service?",
+        "Can you specify the number of years {name} served?"
+    ],
+    "sex": [
+        "What is {name}'s sex?",
+        "What is the sex of {name}?",
+        "Can you tell me {name}'s sex?"
+    ],
+    "shield": [
+        "What shield is associated with {name}?",
+        "Describe {name}'s shield.",
+        "Tell me about the shield of {name}."
+    ],
+    "short description": [
+        "What is a short description of {name}?",
+        "How would you briefly describe {name}?",
+        "Give a short description of {name}."
+    ],
+    "sibilings": [
+        "Who are {name}'s siblings?",
+        "Tell me about {name}'s siblings.",
+        "What can you tell me about {name}'s siblings?"
+    ],
+    "sibling": [
+        "Who was {name}'s sibling?",
+        "What is known about {name}'s sibling?",
+        "Name a sibling of {name}."
+    ],
+    "siblings": [
+        "Who are {name}'s siblings?",
+        "List the siblings of {name}.",
+        "Tell me about {name}'s siblings."
+    ],
+    "signarure": [
+        "What is {name}'s signature?",
+        "Can you show me {name}'s signature?",
+        "Describe {name}'s signature."
+    ],
+    "signature": [
+        "What is {name}'s signature?",
+        "Can you provide {name}'s signature?",
+        "Show me {name}'s signature."
+    ],
+    "signature alt": [
+        "What is {name}'s alternative signature?",
+        "Does {name} have an alternative signature?",
+        "Describe {name}'s alternative signature."
+    ],
+    "signature size": [
+        "What is the size of {name}'s signature?",
+        "How big is {name}'s signature?",
+        "What are the dimensions of {name}'s signature?"
+    ],
+    "significant buildings": [
+        "Which buildings are significantly associated with {name}?",
+        "Name some significant buildings related to {name}.",
+        "What significant buildings are linked to {name}?"
+    ],
+    "sister": [
+        "Who is {name}'s sister?",
+        "Did {name} have a sister?",
+        "Tell me about {name}'s sister."
+    ],
+    "sisters": [
+        "Who are {name}'s sisters?",
+        "List {name}'s sisters.",
+        "How many sisters did {name} have?"
+    ],
+    "siteweb": [
+        "What is {name}'s website?",
+        "Where can I find {name}'s website?",
+        "Can you provide a link to {name}'s website?"
+    ],
+    "size": [
+        "What is {name}'s size?",
+        "How big is {name}?",
+        "Describe the size of {name}."
+    ],
+    "small   office": [
+        "Did {name} have a small office?",
+        "Tell me about {name}'s small office.",
+        "What do you know about {name}'s small office?"
+    ],
+    "son": [
+        "Who is {name}'s son?",
+        "Did {name} have a son?",
+        "Tell me about {name}'s son."
+    ],
+    "sons": [
+        "Who are {name}'s sons?",
+        "List {name}'s sons.",
+        "How many sons did {name} have?"
+    ],
+    "source": [
+        "What is the source of this information about {name}?",
+        "Where did you find information about {name}?",
+        "Cite the source for the information on {name}."
+    ],
+    "speaker": [
+        "Who is {name}'s speaker?",
+        "Is {name} a speaker?",
+        "What is {name}'s role as a speaker?"
+    ],
+    "spoken": [
+        "What languages does {name} speak?",
+        "What languages are spoken by {name}?",
+        "Describe the languages spoken by {name}."
+    ],
+    "sport": [
+        "What sport does {name} play?",
+        "What is {name}'s sport?",
+        "Tell me about {name}'s involvement in sports."
+    ],
+    "spouse": [
+        "Who is {name}'s spouse?",
+        "Who was {name} married to?",
+        "Is {name} married, and if so, to whom?"
+    ],
+    "spouses": [
+        "Who are {name}'s spouses?",
+        "List {name}'s spouses.",
+        "How many spouses did {name} have?"
+    ],
+    "spurce": [
+        "What is the meaning of \"spurce\" in relation to {name}?",
+        "Is there a connection between {name} and \"spurce\"?",
+        "Can you explain the term \"spurce\" in the context of {name}?"
+    ],
+    "spuse": [
+        "Who is {name}'s spouse?",
+        "What is known about {name}'s spouse?",
+        "Tell me about {name}'s marital status and spouse."
+    ],
+    "staff": [
+        "Who comprised {name}'s staff?",
+        "Describe the composition of {name}'s staff.",
+        "What do you know about the people who worked for {name}?"
+    ],
+    "start": [
+        "When did {name}'s term begin?",
+        "What is the start date of {name}'s tenure?",
+        "Tell me about the beginning of {name}'s involvement."
+    ],
+    "start date": [
+        "When did {name}'s term officially start?",
+        "What was {name}'s start date?",
+        "Can you provide {name}'s start date?"
+    ],
+    "state": [
+        "What state is {name} associated with?",
+        "Which state does {name}'s work relate to?",
+        "In what state did {name}'s actions primarily occur?"
+    ],
+    "state assembly": [
+        "Was {name} involved in the state assembly?",
+        "What role did {name} play in the state assembly?",
+        "How did {name}'s actions affect the state assembly?"
+    ],
+    "state delegate": [
+        "Did {name} serve as a state delegate?",
+        "What was {name}'s role as a state delegate?",
+        "Describe {name}'s experience as a state delegate."
+    ],
+    "state house": [
+        "What is {name}'s connection to the state house?",
+        "Did {name} work in the state house?",
+        "How did {name} interact with the state house?"
+    ],
+    "state legislature": [
+        "What is {name}'s involvement with the state legislature?",
+        "Did {name} serve in the state legislature?",
+        "Describe {name}'s role within the state legislature."
+    ],
+    "state senate": [
+        "What was {name}'s role in the state senate?",
+        "Did {name} serve in the state senate?",
+        "How did {name} participate in the state senate?"
+    ],
+    "state/district": [
+        "What state and district is {name} associated with?",
+        "Can you specify the state and district of {name}'s work?",
+        "Where, specifically, did {name} work (state and district)?"
+    ],
+    "status": [
+        "What is {name}'s current status?",
+        "Describe {name}'s status.",
+        "How would you characterize {name}'s current standing?"
+    ],
+    "stepchildren": [
+        "Did {name} have stepchildren?",
+        "How many stepchildren did {name} have?",
+        "Tell me about {name}'s stepchildren."
+    ],
+    "students": [
+        "Who were some notable students of {name}?",
+        "How many students did {name} teach?",
+        "Tell me about {name}'s students."
+    ],
+    "style": [
+        "What is {name}'s style known for?",
+        "Describe {name}'s style.",
+        "What is distinctive about {name}'s style?"
+    ],
+    "subject": [
+        "What was {name}'s main subject?",
+        "What subject did {name} focus on?",
+        "What subject area is {name} associated with?"
+    ],
+    "subject name": [
+        "What is the name of {name}'s subject?",
+        "What specific subject is {name} known for?",
+        "What was the name of the subject {name} studied/taught?"
+    ],
+    "succeeded": [
+        "Who did {name} succeed?",
+        "Whom did {name} replace?",
+        "Who preceded {name} in their position?"
+    ],
+    "succeeded  office": [
+        "What office did {name} succeed in?",
+        "Which office did {name} take over?",
+        "What position did {name} inherit?"
+    ],
+    "succeeding": [
+        "Who succeeded {name}?",
+        "Who replaced {name}?",
+        "Who came after {name} in their position?"
+    ],
+    "succession": [
+        "Describe the succession after {name}.",
+        "What happened after {name}'s time in office?",
+        "How did the succession process unfold after {name}?"
+    ],
+    "successo": [
+        "Who was {name}'s successor?",
+        "Who took over from {name}?",
+        "Who followed {name} in their position?"
+    ],
+    "successor": [
+        "Who was {name}'s successor?",
+        "Who inherited {name}'s position?",
+        "Who followed {name} in their role?"
+    ],
+    "successor appointer": [
+        "Who appointed {name}'s successor?",
+        "By whom was {name}'s replacement chosen?",
+        "Who selected {name}'s successor?"
+    ],
+    "successor birth date": [
+        "When was {name}'s successor born?",
+        "What is the birth date of {name}'s successor?",
+        "Can you provide the birth date of the person who followed {name}?"
+    ],
+    "successor office": [
+        "What office did {name}'s successor hold?",
+        "Tell me about {name}'s successor's office.",
+        "Which office was held by {name}'s successor?"
+    ],
+    "successor term start": [
+        "When did the term of {name}'s successor begin?",
+        "What is the start date of {name}'s successor's term?",
+        "Tell me the start date of {name}'s successor's term."
+    ],
+    "successor!": [
+        "Who was {name}'s successor?",
+        "Tell me about {name}'s successor.",
+        "Can you provide information about {name}'s successor?"
+    ],
+    "successro": [
+        "Who was {name}'s successor?",
+        "Tell me about the individual who succeeded {name}.",
+        "What is known about {name}'s successor?"
+    ],
+    "sucesor": [
+        "Who succeeded {name}?",
+        "Can you name {name}'s successor?",
+        "Tell me the name of the person who came after {name}."
+    ],
+    "sufi order": [
+        "What Sufi order was {name} associated with?",
+        "Describe {name}'s connection to any Sufi order.",
+        "Which Sufi order did {name} belong to, if any?"
+    ],
+    "surname": [
+        "What is {name}'s surname?",
+        "What was {name}'s family name?",
+        "Can you provide {name}'s last name?"
+    ],
+    "suspension": [
+        "What suspensions did {name} experience?",
+        "Describe any suspensions in {name}'s career or life.",
+        "Were there any suspensions related to {name}?"
+    ],
+    "tama\u00f1o": [
+        "What is the size of {name}'s?",
+        "How large was {name}'s?",
+        "Can you provide information on the size of {name}'s?"
+    ],
+    "taoiseach": [
+        "Who was the Taoiseach during {name}'s time?",
+        "Tell me about {name}'s relationship with the Taoiseach.",
+        "What role did {name} play in relation to the Taoiseach?"
+    ],
+    "telephone": [
+        "What was {name}'s telephone number?",
+        "How could one contact {name} by telephone?",
+        "Is {name}'s telephone number publicly available?"
+    ],
+    "television": [
+        "What is {name}'s involvement in television?",
+        "How did television affect {name}'s career?",
+        "Describe {name}'s television appearances or projects."
+    ],
+    "tems end": [
+        "When did {name}'s term officially end?",
+        "What was the date that {name}'s term concluded?",
+        "Can you provide the termination date of {name}'s term?"
+    ],
+    "tenure": [
+        "Describe {name}'s tenure.",
+        "How long was {name}'s tenure?",
+        "What was the duration of {name}'s time in office?"
+    ],
+    "term": [
+        "What term are you referring to for {name}?",
+        "Describe {name}'s term in office.",
+        "What was notable about {name}'s term?"
+    ],
+    "term begin": [
+        "When did {name}'s term begin?",
+        "What is the start date of {name}'s term?",
+        "On what date did {name}'s term commence?"
+    ],
+    "term end": [
+        "When did {name}'s term end?",
+        "What was the end date of {name}'s term?",
+        "When did {name}'s term conclude?"
+    ],
+    "term end appointer": [
+        "Who appointed the successor after {name}'s term?",
+        "Tell me about the person who appointed {name}'s successor.",
+        "Who was responsible for appointing {name}'s successor?"
+    ],
+    "term end office": [
+        "What was the office held at the end of {name}'s term?",
+        "Describe {name}'s office at the end of their term.",
+        "What office did {name} hold at the end of their term?"
+    ],
+    "term end predecessor": [
+        "Who preceded {name} at the end of their term?",
+        "Tell me about the person who came before {name} at the end of their term.",
+        "Can you provide information on the predecessor who followed {name} at the end of their term?"
+    ],
+    "term ended": [
+        "When did {name}'s term officially end?",
+        "What marked the end of {name}'s term?",
+        "How was the ending of {name}'s term characterized?"
+    ],
+    "term ending": [
+        "When was {name}'s term scheduled to end?",
+        "What was the planned end date of {name}'s term?",
+        "What was the expected end date for {name}'s term?"
+    ],
+    "term ends": [
+        "When does {name}'s term end?",
+        "What is the date of {name}'s term's end?",
+        "Provide the ending date for {name}'s term."
+    ],
+    "term label": [
+        "What was the label or title of {name}'s term?",
+        "Describe the name or designation of {name}'s term.",
+        "What was {name}'s term known as?"
+    ],
+    "term star": [
+        "When did {name}'s term start?",
+        "What is the start date of {name}'s term?",
+        "On what date did {name}'s term begin?"
+    ],
+    "term start": [
+        "What is {name}'s term start date?",
+        "When did {name}'s term begin?",
+        "Can you provide the start date of {name}'s term?"
+    ],
+    "term starts": [
+        "When were {name}'s term starts?",
+        "What's the starting date of {name}'s term?",
+        "Could you tell me when {name}'s term commenced?"
+    ],
+    "termend": [
+        "When did {name}'s term end?",
+        "What is the end date of {name}'s term?",
+        "What was the termination date of {name}'s term?"
+    ],
+    "termstart": [
+        "What date did {name}'s term start?",
+        "When was the beginning of {name}'s term?",
+        "Provide the term start date for {name}."
+    ],
+    "tern start": [
+        "What is the start date of {name}'s term?",
+        "When did {name}'s term start?",
+        "Can you tell me when {name}'s term began?"
+    ],
+    "territory": [
+        "What territory is {name} associated with?",
+        "Which territory did {name} govern?",
+        "What territory was {name} known for?"
+    ],
+    "tetm end": [
+        "When exactly did {name}'s term conclude?",
+        "What date marks the end of {name}'s term?",
+        "Can you give me the end date for {name}'s term?"
+    ],
+    "text color": [
+        "What is {name}'s text color?",
+        "Describe the color of {name}'s text.",
+        "What color is the text associated with {name}?"
+    ],
+    "thesis title": [
+        "What is the title of {name}'s thesis?",
+        "What did {name}'s thesis discuss?",
+        "Can you provide the title of {name}'s thesis?"
+    ],
+    "thesis url": [
+        "Where can I find {name}'s thesis online?",
+        "What is the URL for {name}'s thesis?",
+        "Could you provide a link to {name}'s thesis?"
+    ],
+    "thesis year": [
+        "When did {name} complete their thesis?",
+        "In what year did {name}'s thesis defense take place?",
+        "What year was {name}'s thesis published?"
+    ],
+    "thumb": [
+        "What is the purpose of the thumbnail image?",
+        "What image is used as a thumbnail?",
+        "Describe the thumbnail image."
+    ],
+    "thumb    caption": [
+        "What is the caption for the thumbnail image?",
+        "How is the thumbnail image described?",
+        "What text accompanies the thumbnail image?"
+    ],
+    "thumb  caption": [
+        "What is the caption for the thumbnail image?",
+        "Describe the caption for the thumbnail image.",
+        "Can you provide the caption of the thumbnail?"
+    ],
+    "thumb alt": [
+        "What is the alternative text for the thumbnail image?",
+        "What text describes the thumbnail image for accessibility?",
+        "Describe the alternative text for the thumbnail image."
+    ],
+    "thumb birth date": [
+        "What is the birth date shown in the thumbnail image?",
+        "What date of birth is shown in the thumbnail?",
+        "What birth date is featured in the thumbnail image?"
+    ],
+    "thumb caption": [
+        "What is the caption for the thumbnail?",
+        "Describe the thumbnail's caption.",
+        "What text is displayed under the thumbnail image?"
+    ],
+    "thumb center upright": [
+        "Is the thumbnail image centered and upright?",
+        "Describe the thumbnail's positioning and orientation.",
+        "How is the thumbnail image displayed?"
+    ],
+    "thumb left alt": [
+        "What's the alternate text for the thumbnail on the left?",
+        "What is the alternative text for the left-side thumbnail image?",
+        "Describe the alt text for the left thumbnail."
+    ],
+    "thumb name": [
+        "What name is associated with the thumbnail?",
+        "Whose name is displayed with the thumbnail image?",
+        "What name is mentioned in the thumbnail image description?"
+    ],
+    "thumb office": [
+        "What office is shown in the thumbnail image?",
+        "What office does the thumbnail depict?",
+        "Which office is featured in the thumbnail image?"
+    ],
+    "thumb p office": [
+        "What is the previous office shown in the thumbnail?",
+        "What previous office does the thumbnail image represent?",
+        "Which previous office is depicted in the thumbnail image?"
+    ],
+    "thumb right   caption": [
+        "What is the caption on the right of the thumbnail image?",
+        "Describe the caption to the right of the thumbnail.",
+        "What text is displayed to the right of the thumbnail image?"
+    ],
+    "thumb right caption": [
+        "What is the caption on the right side of the thumbnail?",
+        "What does the caption on the right of the thumbnail say?",
+        "Describe the caption associated with the right-side thumbnail image."
+    ],
+    "thumb upright": [
+        "Is the thumbnail image upright?",
+        "How is the thumbnail image oriented?",
+        "Describe the orientation of the thumbnail image."
+    ],
+    "thumbtime": [
+        "What is the thumbtime for {name}?",
+        "Tell me the thumbtime of {name}.",
+        "Can you provide the thumbtime associated with {name}?"
+    ],
+    "titile": [
+        "What is the titile of {name}'s work?",
+        "Tell me about {name}'s titile.",
+        "What is {name}'s titile?"
+    ],
+    "title": [
+        "What is {name}'s title?",
+        "What title does {name} hold?",
+        "Tell me {name}'s title."
+    ],
+    "titles": [
+        "What titles has {name} held?",
+        "List the titles held by {name}.",
+        "Can you tell me about {name}'s titles?"
+    ],
+    "treatment": [
+        "What treatment did {name} receive?",
+        "Describe the treatment {name} underwent.",
+        "What kind of treatment was {name} given?"
+    ],
+    "trend": [
+        "What trend is {name} known for?",
+        "Describe {name}'s trend.",
+        "What is the trend associated with {name}?"
+    ],
+    "tribe": [
+        "What tribe did {name} belong to?",
+        "Which tribe was {name} a member of?",
+        "Tell me about {name}'s tribe."
+    ],
+    "turkey branch": [
+        "What is {name}'s Turkey branch?",
+        "Which Turkey branch is {name} associated with?",
+        "Can you tell me about {name}'s Turkey branch?"
+    ],
+    "twitter": [
+        "What is {name}'s Twitter handle?",
+        "Find {name}'s Twitter account.",
+        "What is the URL of {name}'s Twitter profile?"
+    ],
+    "type": [
+        "What type of person is {name}?",
+        "What is {name}'s type?",
+        "Describe {name}'s type."
+    ],
+    "undergrad": [
+        "Where did {name} attend college?",
+        "What undergraduate institution did {name} attend?",
+        "Tell me about {name}'s undergraduate education."
+    ],
+    "unit": [
+        "What unit was {name} part of?",
+        "Which unit did {name} serve in?",
+        "What is {name}'s unit?"
+    ],
+    "university": [
+        "What university did {name} attend?",
+        "Which university was {name} associated with?",
+        "Tell me about {name}'s university education."
+    ],
+    "upright": [
+        "What does upright mean in the context of {name}?",
+        "How does the term upright apply to {name}?",
+        "Explain the meaning of upright as it relates to {name}."
+    ],
+    "url": [
+        "What is the URL for {name}?",
+        "Find the URL associated with {name}.",
+        "Can you provide a URL for {name}?"
+    ],
+    "vice governor": [
+        "Who is {name}'s vice governor?",
+        "Who is the vice governor of {name}'s state/province?",
+        "Tell me about {name}'s vice governor."
+    ],
+    "vice mayor": [
+        "Who is {name}'s vice mayor?",
+        "Who serves as {name}'s vice mayor?",
+        "Tell me about the vice mayor under {name}."
+    ],
+    "vice president": [
+        "Who is {name}'s vice president?",
+        "Who is the vice president that works with {name}?",
+        "Tell me about {name}'s vice president."
+    ],
+    "vicechairman": [
+        "Who is {name}'s vicechairman?",
+        "Who serves as {name}'s vicechairman?",
+        "Tell me about {name}'s vicechairman."
+    ],
+    "vicegovernor": [
+        "Who is the vice governor for {name}?",
+        "Who is {name}'s vice governor?",
+        "Tell me about {name}'s vice governor."
+    ],
+    "vicemayor": [
+        "Who is {name}'s vice mayor?",
+        "Who serves as the vice mayor for {name}?",
+        "Tell me about {name}'s vice mayor."
+    ],
+    "viceminister": [
+        "Who is {name}'s viceminister?",
+        "Who serves as the viceminister for {name}?",
+        "Tell me about {name}'s viceminister."
+    ],
+    "vicepremier": [
+        "Who is {name}'s vicepremier?",
+        "Who is the vicepremier working with {name}?",
+        "Tell me about {name}'s vicepremier."
+    ],
+    "vicepresident": [
+        "Who is {name}'s vice president?",
+        "Who serves as the vice president for {name}?",
+        "Tell me about {name}'s vice president."
+    ],
+    "viceprimeminister": [
+        "Who is {name}'s viceprimeminister?",
+        "Who is the viceprimeminister for {name}?",
+        "Tell me about {name}'s viceprimeminister."
+    ],
+    "viceroy": [
+        "What viceroyalties did {name} serve?",
+        "In what capacity did {name} serve as a viceroy?",
+        "Tell me about {name}'s time as a viceroy."
+    ],
+    "war": [
+        "What wars was {name} involved in?",
+        "How did {name}'s role in the war unfold?",
+        "Describe {name}'s participation in the war."
+    ],
+    "ward": [
+        "Which ward did {name} serve?",
+        "What is known about {name}'s role in the ward?",
+        "Describe {name}'s association with the ward."
+    ],
+    "wars": [
+        "In which wars did {name} participate?",
+        "What role did {name} play in these wars?",
+        "Give me a summary of {name}'s involvement in various wars."
+    ],
+    "wars and battles": [
+        "List the wars and battles {name} was involved in.",
+        "What was {name}'s role in the wars and battles they participated in?",
+        "Describe {name}'s significant contributions to wars and battles."
+    ],
+    "wealth": [
+        "How wealthy was {name}?",
+        "What was the source of {name}'s wealth?",
+        "Describe {name}'s financial standing."
+    ],
+    "web site": [
+        "What is {name}'s official website?",
+        "Can you provide a link to {name}'s website?",
+        "Where can I find {name}'s online presence?"
+    ],
+    "website": [
+        "What is {name}'s website address?",
+        "Where can I find {name}'s official website?",
+        "Is there an online presence for {name}?"
+    ],
+    "website caption": [
+        "What is the caption for {name}'s website?",
+        "How would you describe {name}'s website?",
+        "What is the purpose of {name}'s website?"
+    ],
+    "weight": [
+        "How much did {name} weigh?",
+        "What was {name}'s weight recorded as?",
+        "What is known about {name}'s weight?"
+    ],
+    "weight lb": [
+        "What was {name}'s weight in pounds?",
+        "How much did {name} weigh in lbs?",
+        "Can you provide {name}'s weight in pounds?"
+    ],
+    "width": [
+        "What is the width of {name}'s...? (depending on the context)",
+        "How wide is {name}'s...? (depending on the context)",
+        "Can you provide the width of {name}'s...?"
+    ],
+    "wife": [
+        "Who was {name}'s wife?",
+        "Tell me about {name}'s wife.",
+        "Was {name} married, and if so, who was his wife?"
+    ],
+    "wives": [
+        "Who were {name}'s wives?",
+        "How many wives did {name} have?",
+        "Tell me about {name}'s marriages."
+    ],
+    "work institution": [
+        "Which institution did {name} work at?",
+        "Where did {name} work?",
+        "Describe {name}'s employment at the institution."
+    ],
+    "work institutions": [
+        "List all the institutions where {name} worked.",
+        "Where did {name} work throughout their career?",
+        "What are {name}'s professional affiliations?"
+    ],
+    "workplaces": [
+        "Where did {name} work?",
+        "What were {name}'s workplaces?",
+        "List the different places {name} worked at."
+    ],
+    "works": [
+        "What are {name}'s notable works?",
+        "What is {name} known for?",
+        "Describe {name}'s body of work."
+    ],
+    "writings": [
+        "What are {name}'s notable writings?",
+        "List some of {name}'s publications.",
+        "What did {name} write?"
+    ],
+    "x  office": [
+        "What office did {name} hold?",
+        "Describe {name}'s role in the office.",
+        "What was {name}'s position in the office?"
+    ],
+    "year": [
+        "In what year did {name}...? (depending on the context)",
+        "When did {name}...? (depending on the context)",
+        "What year is associated with {name}...?"
+    ],
+    "year active": [
+        "During what year was {name} active?",
+        "When was {name} most active?",
+        "What is {name}'s active year?"
+    ],
+    "years": [
+        "During what years was {name}...? (depending on the context)",
+        "When was {name} active?",
+        "What period of time is associated with {name}...?"
+    ],
+    "years active": [
+        "What were {name}'s active years?",
+        "Over how many years was {name} active?",
+        "What is the period of {name}'s active years?"
+    ],
+    "years of service": [
+        "How many years did {name} serve?",
+        "What was the length of {name}'s service?",
+        "Describe {name}'s years of service."
+    ],
+    "yearsactive": [
+        "What years was {name} active?",
+        "During what period was {name} active?",
+        "Tell me about {name}'s active years."
+    ],
+    "youthclubs": [
+        "Which youth clubs was {name} a member of?",
+        "What youth clubs did {name} participate in?",
+        "Name some youth clubs that {name} was involved with."
+    ],
+    "youthyears": [
+        "What years did {name}'s youth career span?",
+        "When were {name}'s youth years?",
+        "Can you tell me about {name}'s youth years?"
+    ],
+    "resident": [
+        "Where was {name} a resident?",
+        "Which place did {name} reside in?",
+        "What is the place of residence of {name}?"
+    ]
+}
